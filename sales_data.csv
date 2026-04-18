@@ -1,0 +1,1001 @@
+Category,City,Customer_Name,Discount,OrderID,Manufacturer,Product_Name,Profit,Quantity,Region,Sales,Segment,ShipMode,State,SubCategory
+Office Supplies,Atlanta,Customer 834,0.7,CA-2023-374857,Brother,Storage Item #94,-89.93,11,South,1782.85,Corporate,Second Class,Georgia,Storage
+Furniture,Boston,Customer 710,0.1,CA-2023-796350,Samsung,Furnishings Item #65,278.96,4,East,1309.56,Corporate,Standard Class,Massachusetts,Furnishings
+Furniture,Seattle,Customer 891,0.2,CA-2023-580021,Brother,Chairs Item #71,26.08,3,West,269.88,Consumer,First Class,Washington,Chairs
+Technology,Los Angeles,Customer 709,0.2,CA-2023-472713,Global,Copiers Item #81,240.53,4,West,674.11,Consumer,Second Class,California,Copiers
+Office Supplies,Phoenix,Customer 339,0.45,CA-2023-393139,Wilson Jones,Storage Item #30,193.9,10,West,2158.42,Corporate,Standard Class,Arizona,Storage
+Office Supplies,Boston,Customer 709,0.2,CA-2023-600699,Samsung,Storage Item #12,-69.4,14,East,1249.39,Corporate,Second Class,Massachusetts,Storage
+Office Supplies,Phoenix,Customer 119,0,CA-2023-903016,Wilson Jones,Art Item #23,9.21,3,West,220.1,Home Office,Standard Class,Arizona,Art
+Technology,Chicago,Customer 477,0,CA-2023-155572,Wilson Jones,Accessories Item #22,-330.06,5,Central,1867.71,Home Office,First Class,Illinois,Accessories
+Furniture,Phoenix,Customer 821,0.7,CA-2023-555495,Samsung,Bookcases Item #42,159.95,5,West,2421.86,Corporate,Standard Class,Arizona,Bookcases
+Technology,Philadelphia,Customer 243,0.7,CA-2023-774266,Global,Copiers Item #18,-16.12,10,East,609.47,Consumer,Same Day,Pennsylvania,Copiers
+Technology,New York City,Customer 557,0.1,CA-2023-805625,Logitech,Machines Item #15,41.57,5,East,2514.08,Corporate,Second Class,New York,Machines
+Technology,Miami,Customer 115,0.7,CA-2023-575903,Logitech,Accessories Item #31,-13.28,4,South,171.74,Corporate,First Class,Florida,Accessories
+Office Supplies,Houston,Customer 497,0.2,CA-2023-213266,Logitech,Storage Item #40,44.06,12,Central,1382.81,Corporate,Same Day,Texas,Storage
+Furniture,Seattle,Customer 519,0.7,CA-2023-147322,Samsung,Tables Item #12,217.87,3,West,2992.01,Corporate,Second Class,Washington,Tables
+Technology,Philadelphia,Customer 888,0.2,CA-2023-865192,Apple,Accessories Item #72,-264.21,8,East,1815,Home Office,Same Day,Pennsylvania,Accessories
+Office Supplies,Atlanta,Customer 213,0,CA-2023-803570,Canon,Art Item #42,-21.71,4,South,174.38,Home Office,Second Class,Georgia,Art
+Office Supplies,Chicago,Customer 487,0.7,CA-2023-332309,Apple,Labels Item #93,-82.71,2,Central,1475.73,Corporate,Second Class,Illinois,Labels
+Furniture,Miami,Customer 936,0.45,CA-2023-190789,Avery,Chairs Item #39,911.89,10,South,2546.88,Home Office,Same Day,Florida,Chairs
+Furniture,Phoenix,Customer 585,0.1,CA-2023-416608,Global,Bookcases Item #43,297.87,12,West,2856.05,Corporate,Standard Class,Arizona,Bookcases
+Furniture,Phoenix,Customer 898,0,CA-2023-775497,HP,Tables Item #25,538.26,8,West,2398.79,Consumer,Same Day,Arizona,Tables
+Furniture,Los Angeles,Customer 437,0.45,CA-2023-937970,Wilson Jones,Bookcases Item #12,-5.44,8,West,2627.5,Consumer,First Class,California,Bookcases
+Technology,Los Angeles,Customer 902,0.7,CA-2023-721882,Avery,Machines Item #37,-412.32,13,West,2240.71,Home Office,Standard Class,California,Machines
+Office Supplies,Chicago,Customer 992,0.45,CA-2023-340535,Brother,Binders Item #19,81.06,4,Central,360.58,Home Office,Same Day,Illinois,Binders
+Furniture,New York City,Customer 207,0.2,CA-2023-989664,Brother,Tables Item #50,-49.21,7,East,806.91,Home Office,First Class,New York,Tables
+Technology,Philadelphia,Customer 401,0.2,CA-2023-380112,Canon,Phones Item #26,630.55,2,East,1666.1,Consumer,Same Day,Pennsylvania,Phones
+Furniture,Phoenix,Customer 537,0,CA-2023-540379,Canon,Chairs Item #45,-379.35,10,West,2180.58,Home Office,Second Class,Arizona,Chairs
+Office Supplies,Miami,Customer 776,0,CA-2023-858801,HP,Storage Item #74,19.43,2,South,204.39,Corporate,Same Day,Florida,Storage
+Technology,Phoenix,Customer 876,0.1,CA-2023-131804,Wilson Jones,Accessories Item #90,735.71,12,West,2747.73,Corporate,First Class,Arizona,Accessories
+Technology,Seattle,Customer 472,0.2,CA-2023-554056,Logitech,Phones Item #58,136.74,6,West,1339.29,Consumer,Standard Class,Washington,Phones
+Technology,Philadelphia,Customer 132,0,CA-2023-513421,Apple,Accessories Item #68,405.96,10,East,2215.82,Home Office,Same Day,Pennsylvania,Accessories
+Technology,Seattle,Customer 742,0.45,CA-2023-729522,Apple,Phones Item #81,130.3,4,West,331.38,Corporate,Second Class,Washington,Phones
+Technology,Atlanta,Customer 139,0.7,CA-2023-138885,Apple,Copiers Item #70,-104.18,5,South,1775.5,Home Office,Second Class,Georgia,Copiers
+Technology,Seattle,Customer 845,0.45,CA-2023-666279,Samsung,Accessories Item #27,-112.26,9,West,699.96,Consumer,Standard Class,Washington,Accessories
+Furniture,Miami,Customer 740,0,CA-2023-734725,Apple,Chairs Item #98,150.1,3,South,563.37,Home Office,Standard Class,Florida,Chairs
+Technology,Atlanta,Customer 388,0.1,CA-2023-105155,Global,Accessories Item #55,29.68,6,South,109.6,Consumer,Second Class,Georgia,Accessories
+Office Supplies,Seattle,Customer 835,0,CA-2023-388665,Logitech,Labels Item #58,568.73,5,West,1919.74,Consumer,Second Class,Washington,Labels
+Technology,Chicago,Customer 796,0.45,CA-2023-290453,Avery,Copiers Item #39,99,3,Central,941.38,Home Office,First Class,Illinois,Copiers
+Technology,Houston,Customer 785,0.1,CA-2023-118419,Apple,Machines Item #12,-8.34,10,Central,777.29,Corporate,First Class,Texas,Machines
+Furniture,Boston,Customer 475,0.45,CA-2023-889643,Samsung,Bookcases Item #67,-162.61,3,East,1923.62,Consumer,Same Day,Massachusetts,Bookcases
+Furniture,Chicago,Customer 277,0.2,CA-2023-115262,Brother,Furnishings Item #44,-286.19,9,Central,1541.32,Consumer,Second Class,Illinois,Furnishings
+Technology,Boston,Customer 164,0,CA-2023-832103,Brother,Accessories Item #99,243.41,1,East,889.82,Consumer,Same Day,Massachusetts,Accessories
+Office Supplies,Los Angeles,Customer 828,0.1,CA-2023-152916,Global,Appliances Item #21,122.69,7,West,2359.68,Home Office,First Class,California,Appliances
+Technology,Philadelphia,Customer 164,0,CA-2023-277379,Samsung,Accessories Item #99,338.87,1,East,1115.16,Home Office,First Class,Pennsylvania,Accessories
+Furniture,Atlanta,Customer 535,0,CA-2023-953627,Global,Bookcases Item #79,195.52,3,South,1044.73,Home Office,Second Class,Georgia,Bookcases
+Office Supplies,Seattle,Customer 144,0.7,CA-2023-296329,Canon,Paper Item #60,382.65,11,West,1753.81,Corporate,Second Class,Washington,Paper
+Technology,Chicago,Customer 139,0.2,CA-2023-426005,Avery,Phones Item #77,546.65,9,Central,1520.68,Home Office,First Class,Illinois,Phones
+Technology,Boston,Customer 318,0.1,CA-2023-670705,Apple,Machines Item #84,206.67,4,East,2669.76,Consumer,Standard Class,Massachusetts,Machines
+Office Supplies,Houston,Customer 422,0.2,CA-2023-279904,Avery,Paper Item #27,336.55,3,Central,2475.29,Home Office,Standard Class,Texas,Paper
+Furniture,Miami,Customer 421,0.7,CA-2023-380128,Logitech,Tables Item #66,175.11,7,South,691.25,Home Office,First Class,Florida,Tables
+Technology,Chicago,Customer 815,0.7,CA-2023-903279,Brother,Phones Item #36,16.44,9,Central,342.62,Corporate,Standard Class,Illinois,Phones
+Furniture,Seattle,Customer 324,0.7,CA-2023-365336,Samsung,Furnishings Item #68,145.86,14,West,493.08,Corporate,Same Day,Washington,Furnishings
+Furniture,New York City,Customer 677,0.2,CA-2023-509246,HP,Bookcases Item #22,-209.79,6,East,1107.44,Corporate,Standard Class,New York,Bookcases
+Furniture,Boston,Customer 331,0.1,CA-2023-407481,Apple,Furnishings Item #73,80.6,6,East,844.08,Home Office,First Class,Massachusetts,Furnishings
+Office Supplies,Chicago,Customer 278,0.45,CA-2023-402765,Avery,Art Item #39,-146.06,5,Central,1727.26,Consumer,Standard Class,Illinois,Art
+Technology,Philadelphia,Customer 127,0.45,CA-2023-474212,Apple,Copiers Item #99,11.31,1,East,607.51,Corporate,Same Day,Pennsylvania,Copiers
+Technology,Los Angeles,Customer 884,0,CA-2023-772030,Global,Copiers Item #14,433.86,14,West,1453.73,Home Office,Same Day,California,Copiers
+Furniture,Chicago,Customer 170,0,CA-2023-345717,Logitech,Chairs Item #16,976.88,12,Central,2506.77,Home Office,Same Day,Illinois,Chairs
+Office Supplies,New York City,Customer 108,0.1,CA-2023-525386,Global,Storage Item #96,441.81,9,East,1772.79,Consumer,Standard Class,New York,Storage
+Technology,Atlanta,Customer 871,0.2,CA-2023-440140,Global,Phones Item #46,421.1,6,South,1061.18,Corporate,First Class,Georgia,Phones
+Office Supplies,Philadelphia,Customer 152,0.7,CA-2023-687053,Apple,Storage Item #34,218.04,12,East,930.84,Home Office,First Class,Pennsylvania,Storage
+Furniture,New York City,Customer 316,0.7,CA-2023-644780,Apple,Bookcases Item #13,235.07,7,East,2230.07,Corporate,First Class,New York,Bookcases
+Technology,Boston,Customer 547,0.1,CA-2023-600276,Avery,Accessories Item #73,1.86,10,East,1219.15,Home Office,Same Day,Massachusetts,Accessories
+Technology,Houston,Customer 283,0.1,CA-2023-956678,Canon,Machines Item #12,31.85,1,Central,1357.43,Consumer,Same Day,Texas,Machines
+Office Supplies,Phoenix,Customer 379,0.45,CA-2023-462954,Avery,Paper Item #81,226.2,10,West,693.53,Home Office,Second Class,Arizona,Paper
+Furniture,Seattle,Customer 640,0,CA-2023-901972,Samsung,Furnishings Item #38,-379.94,3,West,2347.15,Home Office,Standard Class,Washington,Furnishings
+Furniture,Houston,Customer 216,0,CA-2023-158712,Apple,Furnishings Item #94,-22.63,11,Central,1653.1,Corporate,Same Day,Texas,Furnishings
+Furniture,Chicago,Customer 708,0,CA-2023-428491,Logitech,Chairs Item #59,-76.17,13,Central,2889.93,Consumer,Second Class,Illinois,Chairs
+Furniture,Miami,Customer 647,0.2,CA-2023-106224,Wilson Jones,Bookcases Item #88,-37.65,7,South,1915.89,Consumer,First Class,Florida,Bookcases
+Office Supplies,Chicago,Customer 886,0.1,CA-2023-704242,Logitech,Binders Item #47,-58.89,8,Central,1283.79,Home Office,Standard Class,Illinois,Binders
+Furniture,Houston,Customer 238,0,CA-2023-722163,Avery,Bookcases Item #74,505.21,12,Central,2554.33,Consumer,Standard Class,Texas,Bookcases
+Furniture,New York City,Customer 148,0.1,CA-2023-258122,HP,Tables Item #74,330.32,9,East,2285.45,Consumer,First Class,New York,Tables
+Furniture,Los Angeles,Customer 403,0.2,CA-2023-907062,HP,Furnishings Item #99,120.53,11,West,2677.96,Home Office,First Class,California,Furnishings
+Technology,Houston,Customer 157,0.7,CA-2024-833992,Avery,Copiers Item #15,295.93,5,Central,2449.93,Consumer,First Class,Texas,Copiers
+Technology,Atlanta,Customer 747,0,CA-2023-566409,Wilson Jones,Copiers Item #38,42.57,1,South,443.42,Consumer,First Class,Georgia,Copiers
+Furniture,Houston,Customer 553,0,CA-2023-824841,Brother,Chairs Item #83,21.34,10,Central,382.91,Consumer,Same Day,Texas,Chairs
+Furniture,Los Angeles,Customer 481,0.45,CA-2023-128048,Logitech,Tables Item #59,471.11,10,West,1791.79,Corporate,First Class,California,Tables
+Office Supplies,New York City,Customer 393,0.2,CA-2023-387508,Global,Art Item #43,414.56,7,East,2354.8,Consumer,First Class,New York,Art
+Office Supplies,Boston,Customer 906,0,CA-2023-609311,Logitech,Binders Item #47,462.09,1,East,1702.06,Home Office,Second Class,Massachusetts,Binders
+Office Supplies,Atlanta,Customer 218,0.2,CA-2023-594175,Samsung,Paper Item #68,-120.45,14,South,1218.63,Home Office,First Class,Georgia,Paper
+Technology,Atlanta,Customer 267,0.2,CA-2023-206801,Avery,Machines Item #95,-187.48,11,South,2633.49,Home Office,Same Day,Georgia,Machines
+Technology,Atlanta,Customer 226,0.7,CA-2023-742549,Wilson Jones,Phones Item #14,14.84,7,South,2668.1,Consumer,Same Day,Georgia,Phones
+Office Supplies,Seattle,Customer 278,0,CA-2023-631173,Avery,Binders Item #59,887.9,9,West,2441.38,Corporate,Standard Class,Washington,Binders
+Technology,Houston,Customer 919,0.1,CA-2023-326614,Logitech,Accessories Item #58,-398.48,5,Central,2486.38,Consumer,First Class,Texas,Accessories
+Technology,Miami,Customer 237,0.2,CA-2023-573757,Canon,Machines Item #37,633.49,14,South,2976.25,Consumer,Same Day,Florida,Machines
+Technology,New York City,Customer 906,0.45,CA-2023-881651,Logitech,Machines Item #29,1009.76,8,East,2960.73,Home Office,Standard Class,New York,Machines
+Office Supplies,Philadelphia,Customer 184,0.1,CA-2023-340352,Samsung,Labels Item #81,351.44,3,East,1646.08,Consumer,First Class,Pennsylvania,Labels
+Technology,Philadelphia,Customer 163,0.1,CA-2023-644931,Samsung,Accessories Item #15,-81.87,3,East,2609.81,Home Office,Standard Class,Pennsylvania,Accessories
+Technology,Los Angeles,Customer 233,0.2,CA-2023-255073,Wilson Jones,Accessories Item #12,77.1,3,West,813.9,Consumer,Second Class,California,Accessories
+Furniture,Atlanta,Customer 294,0.45,CA-2023-570798,Samsung,Bookcases Item #10,119.4,1,South,424.64,Corporate,Same Day,Georgia,Bookcases
+Office Supplies,Miami,Customer 154,0.7,CA-2023-511551,Brother,Appliances Item #28,604.95,9,South,2634.08,Home Office,Standard Class,Florida,Appliances
+Office Supplies,Atlanta,Customer 430,0.1,CA-2023-903774,Apple,Appliances Item #17,8.67,13,South,115.71,Consumer,First Class,Georgia,Appliances
+Office Supplies,Los Angeles,Customer 726,0.1,CA-2023-485598,Avery,Appliances Item #12,41.58,1,West,295.78,Consumer,Second Class,California,Appliances
+Furniture,Phoenix,Customer 558,0,CA-2023-646492,Global,Furnishings Item #10,-39.61,4,West,352.77,Corporate,Second Class,Arizona,Furnishings
+Technology,Phoenix,Customer 701,0.7,CA-2023-778270,HP,Machines Item #82,45.33,7,West,781.75,Home Office,Standard Class,Arizona,Machines
+Office Supplies,Los Angeles,Customer 622,0,CA-2023-222635,Canon,Labels Item #83,834.71,13,West,2874.67,Consumer,Same Day,California,Labels
+Office Supplies,Atlanta,Customer 100,0.7,CA-2023-482233,Global,Labels Item #80,418.17,8,South,1397.52,Corporate,Same Day,Georgia,Labels
+Office Supplies,Seattle,Customer 124,0.45,CA-2023-863164,HP,Binders Item #33,332.86,9,West,1344.2,Consumer,First Class,Washington,Binders
+Furniture,Los Angeles,Customer 239,0.1,CA-2023-780700,Brother,Bookcases Item #26,740.82,9,West,2858.8,Home Office,Second Class,California,Bookcases
+Office Supplies,Seattle,Customer 775,0,CA-2023-672043,Avery,Binders Item #72,148.79,5,West,679.61,Corporate,First Class,Washington,Binders
+Office Supplies,Philadelphia,Customer 856,0.1,CA-2023-964247,Wilson Jones,Binders Item #46,-364.71,1,East,2698.09,Home Office,First Class,Pennsylvania,Binders
+Furniture,Miami,Customer 200,0.2,CA-2023-973889,HP,Chairs Item #44,379.95,14,South,1727.71,Home Office,First Class,Florida,Chairs
+Technology,Seattle,Customer 869,0.7,CA-2023-117077,HP,Phones Item #67,219.02,14,West,1251.7,Consumer,Standard Class,Washington,Phones
+Furniture,Miami,Customer 516,0.2,CA-2023-443320,Apple,Chairs Item #85,306.36,2,South,1675.88,Corporate,Same Day,Florida,Chairs
+Office Supplies,Chicago,Customer 327,0.1,CA-2023-120943,Canon,Storage Item #25,-7.18,2,Central,125.61,Home Office,Standard Class,Illinois,Storage
+Office Supplies,Atlanta,Customer 194,0.2,CA-2023-851222,Avery,Storage Item #59,154.99,5,South,723.89,Corporate,Same Day,Georgia,Storage
+Furniture,Boston,Customer 941,0,CA-2023-993580,Samsung,Tables Item #27,145.59,6,East,1617.44,Home Office,Standard Class,Massachusetts,Tables
+Office Supplies,Seattle,Customer 313,0,CA-2023-530083,Brother,Labels Item #20,-344.14,13,West,2258.6,Home Office,Same Day,Washington,Labels
+Office Supplies,Miami,Customer 153,0.45,CA-2023-195518,Wilson Jones,Labels Item #30,19.03,9,South,997.31,Home Office,Second Class,Florida,Labels
+Office Supplies,New York City,Customer 252,0.2,CA-2023-911812,Logitech,Labels Item #30,475.3,10,East,2779.02,Home Office,First Class,New York,Labels
+Furniture,Atlanta,Customer 515,0.2,CA-2023-914484,Brother,Tables Item #49,1.2,3,South,1689.26,Home Office,Standard Class,Georgia,Tables
+Furniture,Miami,Customer 247,0.1,CA-2023-155590,HP,Furnishings Item #13,501.5,9,South,2888.08,Home Office,First Class,Florida,Furnishings
+Furniture,Phoenix,Customer 593,0.2,CA-2023-856017,Apple,Bookcases Item #85,599.25,3,West,2054.81,Consumer,Standard Class,Arizona,Bookcases
+Furniture,Atlanta,Customer 167,0.45,CA-2023-247673,Logitech,Furnishings Item #88,524.63,4,South,2213.63,Corporate,Same Day,Georgia,Furnishings
+Technology,Los Angeles,Customer 678,0,CA-2023-757873,Brother,Copiers Item #94,-324.22,10,West,1946.12,Corporate,Same Day,California,Copiers
+Technology,Miami,Customer 817,0.7,CA-2023-792536,Global,Accessories Item #50,-355.96,10,South,2962.94,Consumer,Standard Class,Florida,Accessories
+Office Supplies,New York City,Customer 228,0.7,CA-2023-728188,Apple,Appliances Item #89,61.33,13,East,190.39,Home Office,Second Class,New York,Appliances
+Office Supplies,Los Angeles,Customer 146,0.45,CA-2023-907453,Wilson Jones,Art Item #90,40.93,14,West,169.13,Home Office,Standard Class,California,Art
+Furniture,Seattle,Customer 624,0.1,CA-2023-202002,Avery,Furnishings Item #62,10.78,10,West,204.66,Corporate,Second Class,Washington,Furnishings
+Furniture,Atlanta,Customer 742,0.7,CA-2024-408149,Apple,Bookcases Item #54,139.85,2,South,1607.45,Home Office,Standard Class,Georgia,Bookcases
+Technology,Houston,Customer 302,0.7,CA-2023-448395,Global,Accessories Item #85,613.04,13,Central,2822.51,Home Office,Standard Class,Texas,Accessories
+Office Supplies,Seattle,Customer 636,0.1,CA-2023-353636,Canon,Paper Item #56,187.52,2,West,951.92,Corporate,First Class,Washington,Paper
+Technology,Miami,Customer 653,0.7,CA-2023-777684,Apple,Machines Item #16,830.62,10,South,2671.55,Home Office,Second Class,Florida,Machines
+Furniture,Phoenix,Customer 336,0.45,CA-2023-819448,Canon,Chairs Item #94,114.05,6,West,912.6,Home Office,Second Class,Arizona,Chairs
+Furniture,Boston,Customer 548,0,CA-2023-347265,Apple,Tables Item #57,-135.04,3,East,2527.8,Consumer,Second Class,Massachusetts,Tables
+Furniture,Boston,Customer 449,0.45,CA-2023-898142,Samsung,Tables Item #49,81.07,8,East,2614.14,Corporate,First Class,Massachusetts,Tables
+Furniture,Houston,Customer 745,0.2,CA-2023-511457,Apple,Chairs Item #57,12.91,2,Central,1665.86,Consumer,Same Day,Texas,Chairs
+Technology,Houston,Customer 879,0.45,CA-2023-388320,Canon,Phones Item #32,248.79,12,Central,2744.21,Corporate,Second Class,Texas,Phones
+Office Supplies,New York City,Customer 336,0.1,CA-2023-128545,Avery,Labels Item #22,7.21,9,East,897.65,Home Office,Second Class,New York,Labels
+Office Supplies,Chicago,Customer 724,0.1,CA-2023-561518,Wilson Jones,Appliances Item #23,-24.4,14,Central,537.47,Consumer,Same Day,Illinois,Appliances
+Technology,New York City,Customer 542,0.7,CA-2023-126275,Logitech,Accessories Item #96,658.35,5,East,2752.29,Consumer,Standard Class,New York,Accessories
+Office Supplies,Los Angeles,Customer 572,0.2,CA-2023-881989,Brother,Storage Item #35,159.46,1,West,429.55,Corporate,Second Class,California,Storage
+Furniture,New York City,Customer 702,0.2,CA-2023-346356,Brother,Chairs Item #44,125.73,9,East,488.88,Home Office,Second Class,New York,Chairs
+Furniture,Seattle,Customer 246,0.45,CA-2023-795501,Apple,Bookcases Item #30,177.34,2,West,569.31,Corporate,Second Class,Washington,Bookcases
+Office Supplies,Miami,Customer 609,0,CA-2023-397810,Apple,Labels Item #46,1005.23,4,South,2910.48,Corporate,Standard Class,Florida,Labels
+Technology,Philadelphia,Customer 673,0.45,CA-2023-520350,Wilson Jones,Copiers Item #69,-279.29,5,East,1840.04,Home Office,Second Class,Pennsylvania,Copiers
+Furniture,Los Angeles,Customer 476,0.7,CA-2023-845263,Avery,Bookcases Item #98,663.12,9,West,2764.18,Corporate,Same Day,California,Bookcases
+Furniture,Houston,Customer 602,0.2,CA-2023-362238,Wilson Jones,Chairs Item #62,-240.07,9,Central,2951.04,Corporate,First Class,Texas,Chairs
+Technology,Chicago,Customer 647,0.7,CA-2023-309501,Wilson Jones,Accessories Item #70,-193.31,8,Central,1495.26,Home Office,Second Class,Illinois,Accessories
+Technology,Phoenix,Customer 739,0.7,CA-2023-926875,HP,Machines Item #27,254.33,12,West,2790.65,Consumer,Same Day,Arizona,Machines
+Furniture,Miami,Customer 531,0.1,CA-2023-899061,Wilson Jones,Bookcases Item #61,233.62,5,South,2472.49,Consumer,Same Day,Florida,Bookcases
+Office Supplies,New York City,Customer 132,0.45,CA-2023-640852,Avery,Storage Item #24,660.04,7,East,1922.08,Home Office,Standard Class,New York,Storage
+Technology,Houston,Customer 652,0.45,CA-2023-617234,Logitech,Copiers Item #17,470.33,1,Central,1292.37,Home Office,Same Day,Texas,Copiers
+Technology,Boston,Customer 592,0.45,CA-2023-309356,Canon,Machines Item #64,173.82,2,East,587.27,Consumer,Second Class,Massachusetts,Machines
+Technology,Atlanta,Customer 998,0,CA-2023-465620,Canon,Machines Item #14,64.59,2,South,1202.17,Corporate,Standard Class,Georgia,Machines
+Office Supplies,New York City,Customer 870,0.1,CA-2023-109607,Avery,Labels Item #10,-126.94,13,East,2976.59,Home Office,Same Day,New York,Labels
+Office Supplies,Seattle,Customer 179,0.1,CA-2023-332648,Canon,Storage Item #42,116.26,12,West,1881.04,Home Office,Second Class,Washington,Storage
+Technology,Phoenix,Customer 506,0.1,CA-2023-653166,HP,Accessories Item #66,39.87,11,West,498.5,Home Office,First Class,Arizona,Accessories
+Furniture,New York City,Customer 268,0,CA-2023-763620,Wilson Jones,Chairs Item #26,942.13,8,East,2594.13,Corporate,Second Class,New York,Chairs
+Furniture,Boston,Customer 821,0,CA-2023-216177,Canon,Tables Item #27,71.46,11,East,278.76,Corporate,First Class,Massachusetts,Tables
+Office Supplies,Chicago,Customer 954,0.2,CA-2023-761896,Wilson Jones,Art Item #29,-53.98,3,Central,1598.92,Corporate,Standard Class,Illinois,Art
+Technology,Philadelphia,Customer 374,0.1,CA-2023-442227,Logitech,Accessories Item #46,320.97,3,East,1726.15,Consumer,Same Day,Pennsylvania,Accessories
+Furniture,Seattle,Customer 829,0.2,CA-2023-613788,Apple,Tables Item #62,-135.34,8,West,1410.71,Consumer,Second Class,Washington,Tables
+Technology,Philadelphia,Customer 518,0.7,CA-2023-493302,Canon,Accessories Item #50,82.84,9,East,2385.72,Home Office,Same Day,Pennsylvania,Accessories
+Technology,Miami,Customer 650,0.2,CA-2023-515835,Avery,Copiers Item #68,662.65,9,South,2061.19,Consumer,Standard Class,Florida,Copiers
+Technology,Miami,Customer 851,0.2,CA-2023-287129,Brother,Accessories Item #50,-170.8,8,South,1054.84,Consumer,Same Day,Florida,Accessories
+Furniture,Phoenix,Customer 543,0,CA-2023-606993,Global,Chairs Item #56,132.82,13,West,638.54,Consumer,Same Day,Arizona,Chairs
+Furniture,Atlanta,Customer 371,0.2,CA-2023-337288,Global,Chairs Item #77,-189.26,9,South,2605.43,Home Office,Same Day,Georgia,Chairs
+Office Supplies,Chicago,Customer 118,0.1,CA-2023-894491,HP,Paper Item #85,-108.14,6,Central,2487.7,Home Office,First Class,Illinois,Paper
+Technology,Seattle,Customer 424,0.7,CA-2023-231676,Canon,Phones Item #87,582.55,5,West,2147.51,Corporate,Same Day,Washington,Phones
+Furniture,Phoenix,Customer 734,0,CA-2023-576146,Wilson Jones,Chairs Item #71,134.47,11,West,918.78,Home Office,Same Day,Arizona,Chairs
+Office Supplies,Phoenix,Customer 886,0.7,CA-2023-389650,Canon,Binders Item #38,-69.06,1,West,1406.1,Consumer,Standard Class,Arizona,Binders
+Furniture,Boston,Customer 486,0.1,CA-2023-363858,Samsung,Bookcases Item #50,742.9,11,East,2691.2,Home Office,First Class,Massachusetts,Bookcases
+Technology,New York City,Customer 142,0.45,CA-2023-893890,Samsung,Machines Item #58,384.98,5,East,974.05,Corporate,First Class,New York,Machines
+Furniture,Los Angeles,Customer 308,0.2,CA-2023-918348,Global,Bookcases Item #76,699.1,4,West,2281.32,Corporate,Same Day,California,Bookcases
+Furniture,Atlanta,Customer 638,0.7,CA-2023-634821,Global,Bookcases Item #86,319.06,11,South,1368.17,Corporate,First Class,Georgia,Bookcases
+Technology,Houston,Customer 305,0.2,CA-2023-991697,Canon,Phones Item #54,760.32,10,Central,2484.93,Consumer,Standard Class,Texas,Phones
+Technology,Miami,Customer 972,0.2,CA-2023-125518,Apple,Machines Item #76,628.66,6,South,1813,Home Office,First Class,Florida,Machines
+Technology,Los Angeles,Customer 197,0.45,CA-2023-142367,Samsung,Phones Item #26,-126.16,1,West,760.16,Home Office,First Class,California,Phones
+Furniture,Los Angeles,Customer 166,0.45,CA-2023-506192,Brother,Furnishings Item #87,-440.72,3,West,2847.95,Home Office,First Class,California,Furnishings
+Office Supplies,Los Angeles,Customer 846,0.2,CA-2023-320952,Avery,Binders Item #26,264.99,13,West,1656.59,Home Office,Same Day,California,Binders
+Office Supplies,Chicago,Customer 809,0.7,CA-2023-863915,Global,Appliances Item #39,-171.17,11,Central,1413.16,Home Office,Standard Class,Illinois,Appliances
+Technology,Boston,Customer 414,0.1,CA-2023-596457,Brother,Copiers Item #10,558.74,8,East,2130.18,Consumer,Same Day,Massachusetts,Copiers
+Technology,Chicago,Customer 478,0.2,CA-2023-401343,Wilson Jones,Machines Item #30,-469.03,9,Central,2345.54,Home Office,Same Day,Illinois,Machines
+Office Supplies,Los Angeles,Customer 732,0.45,CA-2023-214087,Wilson Jones,Art Item #69,38.27,10,West,2098.67,Consumer,First Class,California,Art
+Furniture,New York City,Customer 433,0.45,CA-2023-840232,Logitech,Bookcases Item #60,94.34,13,East,268.39,Home Office,Standard Class,New York,Bookcases
+Technology,Boston,Customer 262,0,CA-2023-138506,HP,Machines Item #68,-236.99,13,East,2073.87,Corporate,Standard Class,Massachusetts,Machines
+Furniture,Boston,Customer 781,0,CA-2023-368556,HP,Chairs Item #11,285.79,8,East,1638.27,Corporate,First Class,Massachusetts,Chairs
+Technology,Phoenix,Customer 169,0,CA-2023-475774,HP,Accessories Item #79,-106.85,7,West,852.81,Corporate,Same Day,Arizona,Accessories
+Technology,New York City,Customer 126,0.7,CA-2023-966640,Canon,Accessories Item #89,-225,7,East,1654.74,Consumer,First Class,New York,Accessories
+Furniture,Atlanta,Customer 435,0.1,CA-2023-673830,Samsung,Tables Item #99,94.34,10,South,1634.36,Corporate,Second Class,Georgia,Tables
+Furniture,Phoenix,Customer 301,0.7,CA-2023-125202,Canon,Chairs Item #69,336.1,5,West,2218.58,Corporate,Same Day,Arizona,Chairs
+Office Supplies,New York City,Customer 978,0.7,CA-2023-287402,Logitech,Appliances Item #45,-42.62,7,East,1954.09,Consumer,Same Day,New York,Appliances
+Office Supplies,Miami,Customer 309,0.1,CA-2023-400888,Apple,Paper Item #33,128.17,10,South,593.76,Home Office,First Class,Florida,Paper
+Technology,Philadelphia,Customer 254,0.7,CA-2023-836464,Samsung,Copiers Item #89,575.12,10,East,2746.87,Home Office,Second Class,Pennsylvania,Copiers
+Technology,Los Angeles,Customer 452,0.45,CA-2023-966825,Apple,Phones Item #87,-97.11,3,West,606.56,Home Office,Second Class,California,Phones
+Technology,Miami,Customer 845,0.7,CA-2023-753073,Avery,Machines Item #96,-33.72,7,South,2596.46,Corporate,Standard Class,Florida,Machines
+Office Supplies,Seattle,Customer 394,0.45,CA-2023-103342,Logitech,Paper Item #69,756.95,6,West,2745.59,Corporate,Second Class,Washington,Paper
+Technology,Boston,Customer 452,0.2,CA-2023-389911,HP,Machines Item #21,-413.25,5,East,2278.24,Home Office,Same Day,Massachusetts,Machines
+Technology,Philadelphia,Customer 806,0.2,CA-2023-568551,HP,Copiers Item #87,85.2,12,East,310.55,Corporate,Same Day,Pennsylvania,Copiers
+Technology,Atlanta,Customer 839,0,CA-2023-746162,Apple,Machines Item #39,98.91,14,South,2294.06,Consumer,Standard Class,Georgia,Machines
+Technology,Boston,Customer 510,0.1,CA-2023-547996,Avery,Copiers Item #62,462.36,3,East,1442.23,Consumer,Same Day,Massachusetts,Copiers
+Furniture,Los Angeles,Customer 728,0,CA-2023-205151,Brother,Chairs Item #51,318.01,4,West,1069.07,Home Office,Second Class,California,Chairs
+Technology,Philadelphia,Customer 944,0,CA-2023-913976,Global,Copiers Item #82,-342.4,4,East,2000.47,Consumer,Standard Class,Pennsylvania,Copiers
+Office Supplies,Atlanta,Customer 840,0.2,CA-2023-567624,Avery,Storage Item #63,375.37,3,South,2140.39,Consumer,Standard Class,Georgia,Storage
+Furniture,Phoenix,Customer 829,0.1,CA-2023-600150,Apple,Bookcases Item #92,181.57,4,West,1508.46,Corporate,First Class,Arizona,Bookcases
+Technology,Atlanta,Customer 764,0,CA-2023-245028,Global,Accessories Item #97,-45.16,13,South,239.75,Home Office,Standard Class,Georgia,Accessories
+Office Supplies,Houston,Customer 376,0.1,CA-2023-576721,Wilson Jones,Appliances Item #90,15.79,11,Central,310.88,Home Office,First Class,Texas,Appliances
+Technology,Los Angeles,Customer 402,0.1,CA-2023-596559,Canon,Phones Item #67,-28.49,6,West,811.81,Consumer,Same Day,California,Phones
+Technology,Philadelphia,Customer 503,0.2,CA-2023-808780,Wilson Jones,Machines Item #50,-370.39,4,East,2081.06,Consumer,First Class,Pennsylvania,Machines
+Technology,Boston,Customer 979,0.2,CA-2023-416805,Samsung,Machines Item #10,-12.95,13,East,1603.86,Corporate,First Class,Massachusetts,Machines
+Furniture,Chicago,Customer 313,0,CA-2023-475719,Logitech,Tables Item #96,866.89,8,Central,2349.44,Corporate,Standard Class,Illinois,Tables
+Technology,Seattle,Customer 111,0.7,CA-2023-531402,Apple,Accessories Item #98,320.66,8,West,1029.89,Home Office,Standard Class,Washington,Accessories
+Furniture,Los Angeles,Customer 665,0,CA-2023-283308,Wilson Jones,Furnishings Item #78,-55.83,8,West,2299.4,Corporate,Second Class,California,Furnishings
+Technology,New York City,Customer 350,0.1,CA-2023-652664,Samsung,Accessories Item #55,-74.02,12,East,2445.81,Consumer,Second Class,New York,Accessories
+Technology,New York City,Customer 441,0.1,CA-2023-862641,Global,Phones Item #20,162.97,2,East,2788.76,Corporate,Standard Class,New York,Phones
+Technology,Houston,Customer 880,0.7,CA-2023-969723,Logitech,Machines Item #10,407.76,12,Central,2291.87,Corporate,Second Class,Texas,Machines
+Office Supplies,Los Angeles,Customer 463,0.1,CA-2023-722532,Samsung,Binders Item #96,496.47,1,West,2776.55,Consumer,First Class,California,Binders
+Furniture,Los Angeles,Customer 222,0.45,CA-2023-997778,Global,Furnishings Item #26,751.72,2,West,2404.68,Consumer,Second Class,California,Furnishings
+Technology,New York City,Customer 508,0,CA-2023-191149,Wilson Jones,Copiers Item #68,8.26,11,East,27.31,Consumer,Second Class,New York,Copiers
+Office Supplies,Seattle,Customer 159,0.1,CA-2023-546378,Global,Storage Item #61,339.64,10,West,1135.77,Home Office,Standard Class,Washington,Storage
+Furniture,Atlanta,Customer 745,0.1,CA-2023-630548,Avery,Furnishings Item #91,229.07,6,South,2173.99,Consumer,Same Day,Georgia,Furnishings
+Furniture,New York City,Customer 473,0.45,CA-2023-840861,Avery,Furnishings Item #38,-445.16,8,East,2464.85,Home Office,Second Class,New York,Furnishings
+Furniture,Miami,Customer 105,0.1,CA-2023-942362,Brother,Chairs Item #25,33.83,9,South,2293.41,Home Office,Standard Class,Florida,Chairs
+Office Supplies,Chicago,Customer 499,0.7,CA-2023-787268,Avery,Paper Item #96,9.47,12,Central,307.94,Corporate,Second Class,Illinois,Paper
+Technology,Boston,Customer 569,0.1,CA-2023-800350,HP,Accessories Item #90,548.57,7,East,1799.77,Corporate,Second Class,Massachusetts,Accessories
+Furniture,Chicago,Customer 892,0.1,CA-2023-311696,Samsung,Tables Item #25,-58.34,3,Central,1746.85,Home Office,First Class,Illinois,Tables
+Furniture,Chicago,Customer 980,0.45,CA-2023-368538,Global,Tables Item #35,118.17,10,Central,2752.17,Home Office,Same Day,Illinois,Tables
+Furniture,Atlanta,Customer 410,0.2,CA-2023-794544,Logitech,Chairs Item #89,286.88,10,South,1404.63,Home Office,Second Class,Georgia,Chairs
+Office Supplies,Los Angeles,Customer 756,0.7,CA-2023-906837,Global,Art Item #11,57.67,1,West,196.39,Home Office,Standard Class,California,Art
+Furniture,Chicago,Customer 491,0.45,CA-2023-418651,Avery,Tables Item #93,71,12,Central,204.16,Consumer,Standard Class,Illinois,Tables
+Office Supplies,Phoenix,Customer 744,0.1,CA-2023-439205,Global,Labels Item #11,220.36,2,West,1172.86,Corporate,First Class,Arizona,Labels
+Furniture,Los Angeles,Customer 399,0,CA-2023-546742,Canon,Bookcases Item #45,67.11,4,West,2539.31,Home Office,Second Class,California,Bookcases
+Furniture,Philadelphia,Customer 567,0.45,CA-2023-928906,Canon,Bookcases Item #66,895.18,14,East,2238.02,Home Office,Standard Class,Pennsylvania,Bookcases
+Furniture,New York City,Customer 405,0,CA-2023-615182,Apple,Tables Item #48,-194.11,14,East,2370.42,Corporate,Same Day,New York,Tables
+Furniture,Boston,Customer 846,0.1,CA-2023-162465,HP,Furnishings Item #73,18.15,3,East,263.9,Corporate,Same Day,Massachusetts,Furnishings
+Technology,Los Angeles,Customer 216,0.2,CA-2023-706414,Global,Machines Item #20,774.44,10,West,2600.81,Consumer,Second Class,California,Machines
+Furniture,Houston,Customer 938,0.2,CA-2023-271777,HP,Chairs Item #57,350.95,12,Central,914.93,Consumer,Second Class,Texas,Chairs
+Technology,Phoenix,Customer 210,0.1,CA-2023-819116,HP,Phones Item #39,181.65,10,West,1843.03,Corporate,Same Day,Arizona,Phones
+Furniture,Chicago,Customer 501,0.45,CA-2023-235126,Brother,Tables Item #43,631.71,3,Central,2198.12,Consumer,Standard Class,Illinois,Tables
+Furniture,New York City,Customer 730,0,CA-2023-591733,Samsung,Chairs Item #61,31.79,3,East,1866.46,Consumer,Same Day,New York,Chairs
+Furniture,Houston,Customer 530,0.2,CA-2023-279171,Apple,Chairs Item #49,-242.47,10,Central,1610.07,Consumer,Second Class,Texas,Chairs
+Office Supplies,Atlanta,Customer 552,0.1,CA-2023-876657,Logitech,Binders Item #75,94.34,11,South,927.62,Consumer,Same Day,Georgia,Binders
+Furniture,Miami,Customer 365,0.2,CA-2023-479966,Wilson Jones,Tables Item #64,287.46,8,South,1330.09,Home Office,Standard Class,Florida,Tables
+Furniture,Houston,Customer 967,0.7,CA-2023-263744,Global,Furnishings Item #50,204.54,2,Central,584.55,Corporate,Same Day,Texas,Furnishings
+Furniture,Houston,Customer 444,0.45,CA-2023-481114,Canon,Tables Item #85,202.57,8,Central,1525.32,Consumer,Standard Class,Texas,Tables
+Furniture,Miami,Customer 831,0,CA-2023-854914,Avery,Chairs Item #93,13.23,12,South,893.76,Corporate,Standard Class,Florida,Chairs
+Furniture,Houston,Customer 821,0.7,CA-2023-583958,Samsung,Chairs Item #60,-39.27,14,Central,1049.05,Consumer,Same Day,Texas,Chairs
+Office Supplies,Atlanta,Customer 688,0.7,CA-2023-124788,Apple,Art Item #68,217.24,2,South,1084.2,Consumer,Standard Class,Georgia,Art
+Office Supplies,Chicago,Customer 513,0,CA-2023-356379,Canon,Art Item #56,7.91,11,Central,1930.42,Corporate,First Class,Illinois,Art
+Furniture,Los Angeles,Customer 857,0.45,CA-2023-787386,HP,Bookcases Item #14,-104.24,13,West,1582.46,Consumer,Second Class,California,Bookcases
+Technology,New York City,Customer 190,0.45,CA-2023-523545,Brother,Accessories Item #28,-162.22,1,East,1621.59,Home Office,Second Class,New York,Accessories
+Furniture,Phoenix,Customer 521,0,CA-2023-788312,Samsung,Chairs Item #16,101.73,8,West,282.03,Corporate,Standard Class,Arizona,Chairs
+Office Supplies,Atlanta,Customer 873,0.45,CA-2023-274286,Global,Storage Item #85,305.05,7,South,841.85,Consumer,Standard Class,Georgia,Storage
+Technology,Phoenix,Customer 932,0.1,CA-2023-828484,Avery,Accessories Item #51,-340.83,4,West,2167.24,Home Office,First Class,Arizona,Accessories
+Office Supplies,Houston,Customer 990,0.7,CA-2023-389672,Wilson Jones,Labels Item #74,331.66,7,Central,865.12,Home Office,Second Class,Texas,Labels
+Office Supplies,Phoenix,Customer 590,0,CA-2023-715245,Apple,Binders Item #76,153.94,1,West,2760.4,Home Office,First Class,Arizona,Binders
+Technology,Chicago,Customer 369,0,CA-2023-980187,Wilson Jones,Accessories Item #19,119.65,1,Central,415.29,Consumer,Second Class,Illinois,Accessories
+Furniture,Seattle,Customer 847,0.2,CA-2023-492756,Brother,Chairs Item #78,79.14,4,West,511.58,Consumer,First Class,Washington,Chairs
+Furniture,Philadelphia,Customer 489,0.45,CA-2023-554969,Apple,Chairs Item #77,310.4,9,East,2649.96,Home Office,Second Class,Pennsylvania,Chairs
+Furniture,Phoenix,Customer 737,0.45,CA-2023-746277,Wilson Jones,Chairs Item #17,335.27,3,West,1263.52,Corporate,Same Day,Arizona,Chairs
+Office Supplies,New York City,Customer 266,0.45,CA-2023-478284,Apple,Art Item #31,-55.2,11,East,1889.84,Consumer,Standard Class,New York,Art
+Furniture,Philadelphia,Customer 786,0.45,CA-2023-449569,Apple,Furnishings Item #87,-236.28,2,East,1315.88,Corporate,First Class,Pennsylvania,Furnishings
+Office Supplies,Boston,Customer 250,0.1,CA-2023-530148,Canon,Binders Item #58,57.34,4,East,1209.97,Home Office,First Class,Massachusetts,Binders
+Furniture,Miami,Customer 971,0,CA-2023-374698,HP,Chairs Item #10,4.68,11,South,872.15,Corporate,Same Day,Florida,Chairs
+Furniture,Philadelphia,Customer 426,0,CA-2024-784260,Apple,Furnishings Item #67,192.39,4,East,1996.63,Corporate,First Class,Pennsylvania,Furnishings
+Office Supplies,Miami,Customer 243,0.2,CA-2023-389183,Samsung,Binders Item #72,-150.75,13,South,1810.96,Home Office,Standard Class,Florida,Binders
+Technology,Philadelphia,Customer 405,0.2,CA-2023-411799,Samsung,Machines Item #44,-18.14,13,East,510.67,Corporate,Standard Class,Pennsylvania,Machines
+Technology,Seattle,Customer 233,0.45,CA-2023-216700,Canon,Copiers Item #28,8.55,9,West,2574.54,Consumer,First Class,Washington,Copiers
+Furniture,New York City,Customer 832,0.7,CA-2023-852975,Samsung,Tables Item #92,361.43,9,East,2393.9,Home Office,First Class,New York,Tables
+Office Supplies,Chicago,Customer 463,0.45,CA-2023-109526,Apple,Binders Item #61,248.35,5,Central,1404.01,Corporate,Standard Class,Illinois,Binders
+Furniture,New York City,Customer 960,0.7,CA-2023-616406,Avery,Bookcases Item #42,-103.16,14,East,2312.13,Corporate,First Class,New York,Bookcases
+Furniture,Houston,Customer 579,0.2,CA-2023-597758,Brother,Bookcases Item #70,18,3,Central,470.36,Consumer,Second Class,Texas,Bookcases
+Office Supplies,Boston,Customer 241,0.1,CA-2023-139800,Global,Paper Item #42,-191.79,10,East,2077.86,Corporate,First Class,Massachusetts,Paper
+Technology,Phoenix,Customer 215,0,CA-2023-420565,Apple,Copiers Item #86,-307.92,5,West,2942.58,Corporate,Same Day,Arizona,Copiers
+Technology,Boston,Customer 985,0,CA-2023-688756,Apple,Copiers Item #85,376.19,2,East,2126.48,Consumer,Standard Class,Massachusetts,Copiers
+Furniture,Phoenix,Customer 419,0,CA-2023-266947,Apple,Bookcases Item #99,532.56,8,West,2140.88,Corporate,Same Day,Arizona,Bookcases
+Office Supplies,Chicago,Customer 353,0,CA-2023-292416,Brother,Storage Item #89,118.03,10,Central,884.35,Consumer,Standard Class,Illinois,Storage
+Technology,Miami,Customer 320,0.1,CA-2023-700808,Brother,Machines Item #53,-193.66,9,South,2121.88,Corporate,Second Class,Florida,Machines
+Office Supplies,Philadelphia,Customer 124,0,CA-2023-887696,HP,Labels Item #45,-119.85,12,East,623.96,Consumer,Standard Class,Pennsylvania,Labels
+Furniture,New York City,Customer 835,0,CA-2023-322930,Global,Tables Item #49,707.69,12,East,2376.87,Home Office,Second Class,New York,Tables
+Office Supplies,Houston,Customer 723,0.2,CA-2023-378108,Global,Art Item #23,829.37,5,Central,2463.18,Corporate,First Class,Texas,Art
+Technology,Boston,Customer 569,0.7,CA-2023-716652,Canon,Accessories Item #30,48.16,13,East,166.9,Home Office,Same Day,Massachusetts,Accessories
+Furniture,Miami,Customer 352,0.1,CA-2023-747109,HP,Furnishings Item #83,69.97,4,South,177.92,Consumer,Second Class,Florida,Furnishings
+Technology,Chicago,Customer 401,0.2,CA-2023-743939,Logitech,Machines Item #55,-97.72,13,Central,1267.33,Consumer,Same Day,Illinois,Machines
+Furniture,New York City,Customer 680,0.1,CA-2023-105505,Canon,Tables Item #87,94.3,7,East,552.41,Consumer,Second Class,New York,Tables
+Office Supplies,Boston,Customer 321,0.7,CA-2023-102124,Avery,Storage Item #44,619.11,9,East,1824.9,Home Office,Same Day,Massachusetts,Storage
+Office Supplies,Atlanta,Customer 913,0,CA-2023-989954,Logitech,Appliances Item #73,-514.37,4,South,2904.89,Consumer,Second Class,Georgia,Appliances
+Office Supplies,Houston,Customer 392,0,CA-2023-906949,Samsung,Storage Item #19,-19.89,3,Central,264.75,Consumer,Second Class,Texas,Storage
+Office Supplies,Chicago,Customer 268,0.45,CA-2023-369032,Apple,Labels Item #39,-455.96,13,Central,2328.54,Corporate,Standard Class,Illinois,Labels
+Furniture,Los Angeles,Customer 291,0.7,CA-2023-498255,HP,Tables Item #71,128.96,13,West,1678.17,Home Office,Standard Class,California,Tables
+Technology,Chicago,Customer 180,0.45,CA-2023-118772,HP,Phones Item #78,38.46,8,Central,1052.3,Home Office,First Class,Illinois,Phones
+Technology,Houston,Customer 394,0.2,CA-2023-149342,Logitech,Copiers Item #86,-13.63,8,Central,245.52,Consumer,First Class,Texas,Copiers
+Technology,Seattle,Customer 325,0,CA-2023-992061,Brother,Phones Item #64,132.58,2,West,1106.97,Home Office,Same Day,Washington,Phones
+Furniture,Los Angeles,Customer 208,0.1,CA-2023-882846,Logitech,Bookcases Item #29,35.25,3,West,2505.52,Corporate,Standard Class,California,Bookcases
+Office Supplies,Los Angeles,Customer 236,0.7,CA-2023-869016,Apple,Appliances Item #36,334.77,14,West,1781.59,Home Office,First Class,California,Appliances
+Office Supplies,Chicago,Customer 727,0,CA-2023-922119,HP,Art Item #38,1054.4,8,Central,2869.44,Home Office,Second Class,Illinois,Art
+Technology,New York City,Customer 408,0.7,CA-2023-530369,Avery,Copiers Item #82,-188.2,1,East,2957.27,Corporate,Standard Class,New York,Copiers
+Office Supplies,Miami,Customer 538,0,CA-2023-140970,Avery,Art Item #28,941.69,11,South,2707.08,Consumer,Standard Class,Florida,Art
+Furniture,Chicago,Customer 194,0.45,CA-2023-285007,Brother,Tables Item #25,488.19,7,Central,1268.83,Home Office,Second Class,Illinois,Tables
+Furniture,Houston,Customer 663,0.1,CA-2023-918736,Logitech,Tables Item #67,3.83,6,Central,212.27,Corporate,First Class,Texas,Tables
+Technology,Atlanta,Customer 695,0.45,CA-2023-522498,Apple,Phones Item #69,-83.94,12,South,1825.46,Home Office,Second Class,Georgia,Phones
+Furniture,Boston,Customer 553,0,CA-2023-994643,HP,Chairs Item #20,-282.22,4,East,1826.96,Consumer,Second Class,Massachusetts,Chairs
+Office Supplies,Miami,Customer 142,0.1,CA-2023-266193,Global,Binders Item #13,403.96,6,South,2113.87,Corporate,First Class,Florida,Binders
+Office Supplies,Atlanta,Customer 370,0,CA-2023-982077,Logitech,Art Item #29,-154.46,14,South,2178.01,Home Office,Standard Class,Georgia,Art
+Furniture,Houston,Customer 418,0.1,CA-2023-125443,Brother,Furnishings Item #23,263.84,2,Central,2911.41,Corporate,Second Class,Texas,Furnishings
+Furniture,Boston,Customer 360,0.1,CA-2023-972694,Samsung,Furnishings Item #80,170.12,3,East,1552.76,Home Office,First Class,Massachusetts,Furnishings
+Office Supplies,Chicago,Customer 940,0.1,CA-2023-178768,Avery,Paper Item #46,66.48,4,Central,592.39,Corporate,Standard Class,Illinois,Paper
+Furniture,Chicago,Customer 885,0.45,CA-2023-952677,Avery,Tables Item #46,-275.45,6,Central,1559.99,Home Office,First Class,Illinois,Tables
+Technology,Houston,Customer 902,0.7,CA-2023-269600,Samsung,Copiers Item #63,-274.96,14,Central,2016.09,Corporate,Second Class,Texas,Copiers
+Office Supplies,Boston,Customer 446,0.45,CA-2023-501815,HP,Appliances Item #13,2.95,4,East,18.07,Corporate,Same Day,Massachusetts,Appliances
+Technology,Chicago,Customer 747,0.1,CA-2023-273006,Wilson Jones,Copiers Item #67,139.8,7,Central,1541.26,Home Office,Same Day,Illinois,Copiers
+Office Supplies,Los Angeles,Customer 101,0,CA-2023-963511,Brother,Binders Item #79,-325.9,12,West,1761.73,Consumer,Second Class,California,Binders
+Technology,Phoenix,Customer 693,0.1,CA-2023-648741,Samsung,Copiers Item #89,10.77,10,West,624.69,Consumer,First Class,Arizona,Copiers
+Furniture,Phoenix,Customer 931,0.2,CA-2023-368651,Brother,Bookcases Item #52,90.71,11,West,334.11,Consumer,Second Class,Arizona,Bookcases
+Technology,New York City,Customer 582,0,CA-2023-308810,Apple,Machines Item #70,275.84,13,East,1412.83,Home Office,Second Class,New York,Machines
+Office Supplies,Chicago,Customer 348,0.45,CA-2023-601070,Global,Appliances Item #17,650.53,8,Central,1982.67,Consumer,Same Day,Illinois,Appliances
+Furniture,New York City,Customer 461,0.7,CA-2023-480851,Logitech,Chairs Item #94,39.68,14,East,153.85,Home Office,First Class,New York,Chairs
+Technology,Los Angeles,Customer 437,0.1,CA-2023-819813,Brother,Machines Item #37,-261.17,13,West,1384.16,Consumer,Second Class,California,Machines
+Office Supplies,Houston,Customer 524,0,CA-2023-978840,Canon,Art Item #30,32.15,3,Central,500.47,Home Office,First Class,Texas,Art
+Office Supplies,Atlanta,Customer 768,0.7,CA-2023-152286,Wilson Jones,Appliances Item #81,161.46,6,South,527.44,Home Office,Same Day,Georgia,Appliances
+Furniture,Atlanta,Customer 502,0.7,CA-2023-284834,Avery,Tables Item #62,264.42,9,South,737.86,Home Office,Same Day,Georgia,Tables
+Furniture,Houston,Customer 930,0.2,CA-2023-452913,Logitech,Bookcases Item #70,-53.68,6,Central,1492.27,Consumer,Standard Class,Texas,Bookcases
+Technology,Seattle,Customer 961,0,CA-2023-720229,Samsung,Accessories Item #28,435.67,9,West,2288.9,Corporate,Second Class,Washington,Accessories
+Office Supplies,New York City,Customer 228,0.45,CA-2023-308279,Apple,Art Item #51,40.65,3,East,1030.94,Consumer,First Class,New York,Art
+Furniture,Houston,Customer 528,0.2,CA-2023-628960,Canon,Chairs Item #31,132.72,10,Central,666.91,Home Office,Same Day,Texas,Chairs
+Office Supplies,Los Angeles,Customer 426,0.7,CA-2023-377350,HP,Appliances Item #70,-127.75,5,West,1161.27,Home Office,Second Class,California,Appliances
+Technology,Los Angeles,Customer 182,0.1,CA-2023-899329,Canon,Machines Item #78,14.38,5,West,153,Corporate,Standard Class,California,Machines
+Technology,Boston,Customer 957,0,CA-2023-847270,Logitech,Machines Item #11,480.82,7,East,2765.77,Home Office,Standard Class,Massachusetts,Machines
+Furniture,Atlanta,Customer 491,0,CA-2023-895121,Logitech,Furnishings Item #47,396.36,5,South,1990.47,Consumer,Standard Class,Georgia,Furnishings
+Furniture,New York City,Customer 396,0,CA-2023-811151,HP,Furnishings Item #97,526.15,5,East,2545.17,Consumer,First Class,New York,Furnishings
+Technology,Phoenix,Customer 998,0.45,CA-2023-993043,Logitech,Machines Item #15,822.88,10,West,2750.14,Consumer,Standard Class,Arizona,Machines
+Technology,Los Angeles,Customer 721,0.7,CA-2023-281755,HP,Accessories Item #56,365.04,2,West,2410.24,Consumer,Same Day,California,Accessories
+Furniture,Boston,Customer 593,0.1,CA-2023-557319,Canon,Tables Item #15,327.47,13,East,948.88,Corporate,Second Class,Massachusetts,Tables
+Office Supplies,Seattle,Customer 322,0.2,CA-2023-999649,Brother,Appliances Item #96,37.21,8,West,177.36,Corporate,Same Day,Washington,Appliances
+Technology,Houston,Customer 549,0.7,CA-2023-424120,Canon,Machines Item #93,-134.3,13,Central,2707.51,Consumer,Second Class,Texas,Machines
+Office Supplies,Philadelphia,Customer 247,0.7,CA-2023-664282,Logitech,Paper Item #19,119.38,7,East,367.05,Home Office,First Class,Pennsylvania,Paper
+Technology,New York City,Customer 994,0.1,CA-2023-393112,Samsung,Machines Item #61,265.37,9,East,1536.2,Corporate,Same Day,New York,Machines
+Furniture,Seattle,Customer 224,0.7,CA-2023-700151,Wilson Jones,Bookcases Item #12,283.2,5,West,870.96,Home Office,Standard Class,Washington,Bookcases
+Technology,Seattle,Customer 792,0.1,CA-2023-914893,Samsung,Machines Item #71,201.24,5,West,855.23,Consumer,Same Day,Washington,Machines
+Technology,Atlanta,Customer 249,0.2,CA-2023-634339,Global,Copiers Item #70,13.35,10,South,2069.94,Consumer,Second Class,Georgia,Copiers
+Furniture,Boston,Customer 981,0.7,CA-2023-787546,Avery,Bookcases Item #51,11.39,5,East,321.6,Home Office,First Class,Massachusetts,Bookcases
+Technology,Miami,Customer 153,0.2,CA-2023-588451,Brother,Copiers Item #65,-115.22,8,South,1342.48,Home Office,Same Day,Florida,Copiers
+Furniture,Boston,Customer 654,0.2,CA-2023-513677,HP,Furnishings Item #28,704.85,14,East,2745.37,Home Office,Second Class,Massachusetts,Furnishings
+Technology,Los Angeles,Customer 486,0.1,CA-2023-497239,Global,Machines Item #58,498.44,5,West,2886.81,Consumer,Second Class,California,Machines
+Furniture,Boston,Customer 393,0.45,CA-2023-678625,Brother,Bookcases Item #11,-347.66,14,East,2448.93,Home Office,Second Class,Massachusetts,Bookcases
+Furniture,Miami,Customer 645,0.1,CA-2023-144441,Avery,Furnishings Item #72,-182.49,9,South,1656.37,Consumer,Same Day,Florida,Furnishings
+Technology,Boston,Customer 247,0.45,CA-2023-927105,Canon,Accessories Item #47,288.65,1,East,2893.69,Consumer,Same Day,Massachusetts,Accessories
+Office Supplies,Phoenix,Customer 646,0.1,CA-2023-620133,Brother,Art Item #27,-47.38,11,West,1257.11,Consumer,First Class,Arizona,Art
+Technology,Houston,Customer 809,0.2,CA-2023-967657,Canon,Machines Item #49,11.8,1,Central,268.59,Home Office,Same Day,Texas,Machines
+Office Supplies,Philadelphia,Customer 407,0.7,CA-2023-899096,Samsung,Storage Item #32,376.53,11,East,1249.65,Home Office,Second Class,Pennsylvania,Storage
+Office Supplies,Miami,Customer 890,0.45,CA-2023-309446,Canon,Art Item #13,-8.08,13,South,231.16,Consumer,Standard Class,Florida,Art
+Technology,Seattle,Customer 637,0.2,CA-2023-247986,Brother,Machines Item #41,10.86,10,West,28.21,Consumer,Same Day,Washington,Machines
+Technology,New York City,Customer 909,0.7,CA-2023-868324,Brother,Copiers Item #77,-376.2,8,East,1976.68,Home Office,Second Class,New York,Copiers
+Furniture,Seattle,Customer 270,0.2,CA-2023-283119,Avery,Bookcases Item #87,148.92,11,West,537.79,Consumer,Standard Class,Washington,Bookcases
+Furniture,Atlanta,Customer 185,0,CA-2023-150954,Canon,Tables Item #94,45.41,2,South,399.15,Corporate,Standard Class,Georgia,Tables
+Furniture,Miami,Customer 860,0.45,CA-2023-313296,Apple,Tables Item #41,153.97,14,South,595.73,Corporate,Standard Class,Florida,Tables
+Technology,Seattle,Customer 953,0.1,CA-2023-428696,Avery,Copiers Item #56,-53.95,12,West,2016.62,Consumer,First Class,Washington,Copiers
+Office Supplies,Philadelphia,Customer 307,0.7,CA-2023-221155,Canon,Labels Item #78,86.05,10,East,2575.9,Home Office,Second Class,Pennsylvania,Labels
+Office Supplies,Seattle,Customer 366,0.45,CA-2023-292232,Brother,Storage Item #21,-299.91,10,West,2587.92,Home Office,Second Class,Washington,Storage
+Furniture,Los Angeles,Customer 391,0.45,CA-2023-213189,Canon,Tables Item #81,15.87,14,West,149.82,Corporate,Standard Class,California,Tables
+Technology,Phoenix,Customer 423,0,CA-2023-599941,Wilson Jones,Machines Item #48,206.63,3,West,1555.84,Home Office,Second Class,Arizona,Machines
+Office Supplies,Los Angeles,Customer 787,0.7,CA-2023-754584,Avery,Binders Item #96,59.92,6,West,296.56,Home Office,First Class,California,Binders
+Technology,Phoenix,Customer 882,0.7,CA-2023-780688,Samsung,Copiers Item #62,79.47,1,West,632.97,Home Office,Same Day,Arizona,Copiers
+Technology,Los Angeles,Customer 240,0.1,CA-2023-157833,Apple,Phones Item #16,354.17,9,West,1189.68,Home Office,Same Day,California,Phones
+Technology,Seattle,Customer 638,0.7,CA-2023-698782,Logitech,Machines Item #65,-25.97,9,West,1132.99,Home Office,Second Class,Washington,Machines
+Furniture,Los Angeles,Customer 523,0,CA-2023-418635,Apple,Tables Item #29,336.24,12,West,1402.65,Consumer,Second Class,California,Tables
+Office Supplies,Los Angeles,Customer 172,0.7,CA-2023-393048,Samsung,Art Item #66,719.35,11,West,1846.02,Consumer,First Class,California,Art
+Technology,Atlanta,Customer 570,0,CA-2023-569100,Canon,Copiers Item #39,-11.62,2,South,2730.59,Corporate,Second Class,Georgia,Copiers
+Technology,Boston,Customer 952,0,CA-2023-287026,Brother,Copiers Item #96,89.42,1,East,1829.68,Consumer,Standard Class,Massachusetts,Copiers
+Technology,Phoenix,Customer 968,0.2,CA-2023-232429,Apple,Phones Item #51,774.26,11,West,2970.49,Home Office,Same Day,Arizona,Phones
+Office Supplies,Miami,Customer 309,0,CA-2023-159801,Samsung,Binders Item #75,407.73,7,South,1600.81,Corporate,First Class,Florida,Binders
+Furniture,Los Angeles,Customer 635,0.2,CA-2023-496557,Wilson Jones,Furnishings Item #50,21.72,7,West,64,Home Office,First Class,California,Furnishings
+Furniture,Boston,Customer 892,0.45,CA-2023-342957,Logitech,Tables Item #27,565.89,2,East,1633.37,Home Office,Second Class,Massachusetts,Tables
+Technology,Phoenix,Customer 988,0,CA-2023-957570,Canon,Copiers Item #73,158.9,6,West,794.64,Corporate,Second Class,Arizona,Copiers
+Furniture,Phoenix,Customer 419,0.1,CA-2023-593990,Logitech,Bookcases Item #64,-374.62,14,West,2586.39,Home Office,Second Class,Arizona,Bookcases
+Furniture,New York City,Customer 469,0.7,CA-2023-630978,Avery,Bookcases Item #89,623.3,14,East,2510.82,Corporate,Second Class,New York,Bookcases
+Technology,Houston,Customer 789,0.45,CA-2023-430974,Wilson Jones,Machines Item #61,-196.72,1,Central,1722.17,Home Office,Second Class,Texas,Machines
+Office Supplies,New York City,Customer 157,0.1,CA-2023-831186,Brother,Appliances Item #63,-76.95,10,East,654.22,Consumer,Same Day,New York,Appliances
+Furniture,Atlanta,Customer 943,0.2,CA-2023-989550,Canon,Bookcases Item #58,599.84,11,South,1828.98,Corporate,Second Class,Georgia,Bookcases
+Technology,Atlanta,Customer 516,0.7,CA-2023-174048,Apple,Machines Item #27,-279.5,5,South,2130.12,Corporate,First Class,Georgia,Machines
+Technology,Boston,Customer 877,0.1,CA-2023-214865,Logitech,Phones Item #45,10.37,3,East,61.82,Consumer,Same Day,Massachusetts,Phones
+Technology,Houston,Customer 158,0,CA-2023-220805,Wilson Jones,Accessories Item #39,-51.43,2,Central,1908.91,Home Office,Standard Class,Texas,Accessories
+Office Supplies,Seattle,Customer 134,0,CA-2023-590862,Wilson Jones,Appliances Item #46,943.57,2,West,2423.28,Corporate,First Class,Washington,Appliances
+Technology,Los Angeles,Customer 718,0.1,CA-2023-716330,HP,Machines Item #70,-8.9,1,West,767.08,Corporate,Second Class,California,Machines
+Office Supplies,Phoenix,Customer 808,0.7,CA-2023-827378,HP,Paper Item #39,405.48,3,West,1867.31,Home Office,Second Class,Arizona,Paper
+Office Supplies,Miami,Customer 225,0.2,CA-2023-252399,Global,Storage Item #20,250.12,2,South,916.75,Home Office,First Class,Florida,Storage
+Technology,Houston,Customer 497,0.7,CA-2023-448223,Apple,Copiers Item #32,-201.2,4,Central,1390.19,Corporate,Second Class,Texas,Copiers
+Technology,Chicago,Customer 120,0.45,CA-2023-398272,Global,Accessories Item #19,8.32,7,Central,2436.59,Home Office,Standard Class,Illinois,Accessories
+Technology,Philadelphia,Customer 645,0.45,CA-2023-945490,Logitech,Machines Item #94,446.22,12,East,2699.02,Home Office,Same Day,Pennsylvania,Machines
+Office Supplies,Phoenix,Customer 938,0.2,CA-2023-607895,Canon,Storage Item #96,13.55,13,West,166.39,Home Office,Standard Class,Arizona,Storage
+Technology,Boston,Customer 461,0.7,CA-2023-739756,Samsung,Phones Item #13,-116.93,13,East,700,Corporate,Standard Class,Massachusetts,Phones
+Technology,Chicago,Customer 758,0.7,CA-2023-112266,Brother,Copiers Item #66,38.5,1,Central,598.02,Corporate,Standard Class,Illinois,Copiers
+Office Supplies,New York City,Customer 370,0.1,CA-2023-950297,Samsung,Storage Item #26,147.56,4,East,464.92,Home Office,Standard Class,New York,Storage
+Technology,Atlanta,Customer 152,0.45,CA-2023-312317,Canon,Copiers Item #98,-113.95,12,South,748.96,Consumer,Same Day,Georgia,Copiers
+Furniture,Seattle,Customer 498,0.1,CA-2023-851609,Logitech,Chairs Item #83,-15.27,9,West,698.65,Home Office,Standard Class,Washington,Chairs
+Technology,Atlanta,Customer 295,0,CA-2023-558206,Logitech,Phones Item #67,-303.66,3,South,1780.01,Consumer,Second Class,Georgia,Phones
+Office Supplies,Los Angeles,Customer 614,0.1,CA-2023-354754,Canon,Art Item #68,-268.09,14,West,1885.8,Home Office,Second Class,California,Art
+Furniture,Atlanta,Customer 368,0,CA-2023-763368,Samsung,Tables Item #96,5.45,11,South,31.34,Consumer,Standard Class,Georgia,Tables
+Technology,Boston,Customer 250,0.45,CA-2023-274148,Samsung,Machines Item #58,640.28,8,East,2621,Consumer,Second Class,Massachusetts,Machines
+Office Supplies,Boston,Customer 975,0.2,CA-2023-743438,Samsung,Paper Item #63,450.92,6,East,1228.86,Home Office,Standard Class,Massachusetts,Paper
+Furniture,Boston,Customer 784,0.1,CA-2023-154958,Samsung,Tables Item #99,-10.41,8,East,1008.19,Corporate,Second Class,Massachusetts,Tables
+Office Supplies,New York City,Customer 202,0,CA-2023-178391,Wilson Jones,Storage Item #48,205.6,2,East,2051.3,Consumer,Same Day,New York,Storage
+Technology,Chicago,Customer 666,0,CA-2023-689256,Brother,Phones Item #98,-182.67,3,Central,1497.35,Consumer,First Class,Illinois,Phones
+Technology,Houston,Customer 458,0.45,CA-2023-446866,Brother,Copiers Item #73,-10.39,14,Central,2297.22,Corporate,First Class,Texas,Copiers
+Furniture,Boston,Customer 190,0.7,CA-2023-550807,Global,Tables Item #46,-20.31,14,East,1636.21,Corporate,Standard Class,Massachusetts,Tables
+Technology,New York City,Customer 818,0.45,CA-2023-304972,Global,Phones Item #12,662.48,9,East,1900.29,Consumer,Second Class,New York,Phones
+Furniture,Los Angeles,Customer 254,0.7,CA-2023-338964,Global,Chairs Item #89,-290.41,7,West,1953.16,Corporate,First Class,California,Chairs
+Technology,Houston,Customer 861,0,CA-2023-481865,Logitech,Accessories Item #11,445.44,10,Central,2587.74,Consumer,Second Class,Texas,Accessories
+Technology,Chicago,Customer 789,0,CA-2023-562662,Apple,Machines Item #18,89.26,5,Central,1545.07,Home Office,First Class,Illinois,Machines
+Furniture,Seattle,Customer 785,0.45,CA-2023-561423,Canon,Bookcases Item #49,85.02,3,West,2195.34,Home Office,Standard Class,Washington,Bookcases
+Office Supplies,Chicago,Customer 482,0.7,CA-2023-391114,Brother,Appliances Item #82,346.91,6,Central,1617.17,Corporate,Standard Class,Illinois,Appliances
+Office Supplies,Atlanta,Customer 809,0.1,CA-2023-425787,Wilson Jones,Storage Item #32,37.85,7,South,231.59,Consumer,Second Class,Georgia,Storage
+Office Supplies,Atlanta,Customer 978,0.7,CA-2023-867131,HP,Binders Item #21,209.83,9,South,952.99,Corporate,Standard Class,Georgia,Binders
+Furniture,New York City,Customer 344,0.1,CA-2023-951202,Wilson Jones,Bookcases Item #90,408.62,7,East,2226,Home Office,Second Class,New York,Bookcases
+Technology,Phoenix,Customer 701,0,CA-2023-233978,Avery,Machines Item #27,151.28,8,West,1402.99,Corporate,First Class,Arizona,Machines
+Furniture,Seattle,Customer 817,0.1,CA-2023-947222,Brother,Tables Item #41,70.13,5,West,1825.73,Home Office,Second Class,Washington,Tables
+Technology,New York City,Customer 899,0.2,CA-2023-816894,Brother,Phones Item #66,-5.57,7,East,127.55,Home Office,Same Day,New York,Phones
+Office Supplies,Chicago,Customer 684,0.7,CA-2023-373400,Wilson Jones,Binders Item #38,549.79,11,Central,2454.64,Corporate,Second Class,Illinois,Binders
+Office Supplies,Seattle,Customer 280,0.45,CA-2023-270178,Samsung,Paper Item #58,-193.15,14,West,1026.65,Home Office,Standard Class,Washington,Paper
+Office Supplies,New York City,Customer 975,0.45,CA-2023-359779,Brother,Appliances Item #48,-176.26,11,East,1085.75,Home Office,Same Day,New York,Appliances
+Technology,Atlanta,Customer 833,0.45,CA-2023-154336,Avery,Copiers Item #27,250.99,3,South,2580.89,Home Office,Same Day,Georgia,Copiers
+Furniture,Miami,Customer 217,0.1,CA-2023-503297,Wilson Jones,Bookcases Item #47,-4.38,1,South,366.22,Consumer,First Class,Florida,Bookcases
+Technology,Philadelphia,Customer 619,0.2,CA-2023-920581,Apple,Accessories Item #51,41.72,6,East,2193.11,Home Office,Standard Class,Pennsylvania,Accessories
+Furniture,Atlanta,Customer 981,0,CA-2023-114983,Logitech,Bookcases Item #83,135.27,4,South,1601.26,Consumer,First Class,Georgia,Bookcases
+Technology,Philadelphia,Customer 252,0.7,CA-2023-794956,Canon,Machines Item #43,137.89,3,East,1353.62,Consumer,First Class,Pennsylvania,Machines
+Technology,Houston,Customer 705,0.45,CA-2023-908700,Global,Machines Item #66,169,7,Central,1367.45,Consumer,Same Day,Texas,Machines
+Furniture,Phoenix,Customer 469,0.7,CA-2023-646269,Canon,Furnishings Item #45,340.15,4,West,1498.58,Consumer,Second Class,Arizona,Furnishings
+Furniture,Atlanta,Customer 134,0.7,CA-2023-744626,HP,Bookcases Item #79,-9.93,13,South,693.21,Consumer,Second Class,Georgia,Bookcases
+Technology,Chicago,Customer 406,0.2,CA-2023-953527,Avery,Copiers Item #72,27.27,6,Central,1427.28,Consumer,First Class,Illinois,Copiers
+Office Supplies,Chicago,Customer 384,0.2,CA-2023-633562,Brother,Art Item #81,88.28,11,Central,1033.03,Corporate,Second Class,Illinois,Art
+Furniture,Atlanta,Customer 121,0.45,CA-2023-209555,Logitech,Furnishings Item #79,447,3,South,2273.02,Corporate,Second Class,Georgia,Furnishings
+Office Supplies,Philadelphia,Customer 254,0.2,CA-2023-860968,HP,Paper Item #32,33.21,13,East,167.77,Consumer,First Class,Pennsylvania,Paper
+Office Supplies,Los Angeles,Customer 556,0.7,CA-2023-724768,Brother,Binders Item #30,44.64,10,West,1139.95,Home Office,Second Class,California,Binders
+Furniture,Los Angeles,Customer 395,0.45,CA-2023-313735,Wilson Jones,Furnishings Item #72,316.87,12,West,1041.17,Home Office,First Class,California,Furnishings
+Furniture,Boston,Customer 527,0.2,CA-2023-738265,Canon,Bookcases Item #48,431.62,10,East,1500.38,Consumer,Standard Class,Massachusetts,Bookcases
+Office Supplies,Chicago,Customer 747,0.1,CA-2023-436220,Wilson Jones,Storage Item #78,147.63,4,Central,533.39,Corporate,Same Day,Illinois,Storage
+Furniture,Houston,Customer 480,0.7,CA-2023-969030,Samsung,Chairs Item #58,-78.85,2,Central,1353.86,Consumer,Same Day,Texas,Chairs
+Office Supplies,Atlanta,Customer 653,0.7,CA-2023-866341,Canon,Storage Item #40,-118.46,5,South,1643.84,Corporate,Same Day,Georgia,Storage
+Office Supplies,New York City,Customer 333,0,CA-2023-162839,Canon,Paper Item #83,-115.84,6,East,2344.87,Corporate,Standard Class,New York,Paper
+Technology,Boston,Customer 936,0,CA-2023-188014,Apple,Accessories Item #11,-258.6,13,East,1540.29,Corporate,Standard Class,Massachusetts,Accessories
+Technology,Chicago,Customer 143,0,CA-2023-122681,Wilson Jones,Accessories Item #81,209.74,13,Central,1306.58,Corporate,First Class,Illinois,Accessories
+Furniture,Miami,Customer 816,0.2,CA-2023-165750,Global,Furnishings Item #49,596.63,14,South,1507.13,Consumer,Standard Class,Florida,Furnishings
+Office Supplies,Los Angeles,Customer 263,0.1,CA-2023-782949,Wilson Jones,Art Item #66,134.16,14,West,2232.81,Home Office,Second Class,California,Art
+Office Supplies,Miami,Customer 590,0,CA-2023-149404,HP,Art Item #59,-150.6,8,South,995.94,Corporate,First Class,Florida,Art
+Furniture,Atlanta,Customer 578,0.7,CA-2023-396103,Samsung,Bookcases Item #90,416.14,9,South,2368.84,Corporate,Standard Class,Georgia,Bookcases
+Technology,Seattle,Customer 592,0.45,CA-2023-773378,Samsung,Machines Item #67,183.06,13,West,2664.51,Home Office,Same Day,Washington,Machines
+Furniture,Phoenix,Customer 640,0,CA-2023-971085,Canon,Furnishings Item #74,-39.94,12,West,319,Corporate,Second Class,Arizona,Furnishings
+Technology,Atlanta,Customer 504,0.1,CA-2023-298267,Avery,Machines Item #18,-185.23,11,South,1418.4,Home Office,Second Class,Georgia,Machines
+Office Supplies,New York City,Customer 230,0.7,CA-2023-714937,Canon,Labels Item #79,-20.82,9,East,311.93,Consumer,Second Class,New York,Labels
+Furniture,Miami,Customer 443,0.45,CA-2023-844332,Apple,Furnishings Item #42,4.09,6,South,53.44,Corporate,Second Class,Florida,Furnishings
+Technology,Phoenix,Customer 793,0,CA-2023-974273,Brother,Phones Item #64,720.58,12,West,1964.33,Home Office,Standard Class,Arizona,Phones
+Furniture,New York City,Customer 247,0.45,CA-2023-856712,Apple,Tables Item #76,-55.52,1,East,337.7,Home Office,First Class,New York,Tables
+Office Supplies,Houston,Customer 741,0,CA-2023-285968,Wilson Jones,Paper Item #69,13.15,13,Central,2310.68,Consumer,Standard Class,Texas,Paper
+Office Supplies,Los Angeles,Customer 694,0.45,CA-2023-973734,Brother,Appliances Item #53,-21.88,4,West,506.87,Consumer,Second Class,California,Appliances
+Technology,Phoenix,Customer 484,0.1,CA-2023-829421,Logitech,Copiers Item #99,-234.72,12,West,1840.79,Home Office,First Class,Arizona,Copiers
+Office Supplies,Boston,Customer 873,0.1,CA-2023-894881,Logitech,Art Item #64,11.81,13,East,294.32,Corporate,Standard Class,Massachusetts,Art
+Office Supplies,Atlanta,Customer 699,0.45,CA-2023-814620,Wilson Jones,Appliances Item #78,-75.74,11,South,962.59,Consumer,Second Class,Georgia,Appliances
+Technology,Chicago,Customer 829,0,CA-2023-356173,Logitech,Machines Item #63,69.16,5,Central,428.57,Home Office,First Class,Illinois,Machines
+Furniture,Philadelphia,Customer 749,0.7,CA-2023-233853,Logitech,Chairs Item #95,-48.64,9,East,252.08,Home Office,Standard Class,Pennsylvania,Chairs
+Furniture,Los Angeles,Customer 263,0.45,CA-2023-601924,Logitech,Chairs Item #80,647.26,1,West,2926.54,Corporate,Second Class,California,Chairs
+Technology,Phoenix,Customer 616,0.1,CA-2023-102104,Logitech,Machines Item #92,669.3,13,West,1761.61,Home Office,First Class,Arizona,Machines
+Furniture,Chicago,Customer 794,0.2,CA-2023-718157,Avery,Chairs Item #14,364.33,6,Central,1198.16,Corporate,Same Day,Illinois,Chairs
+Office Supplies,Seattle,Customer 771,0.1,CA-2023-470858,Logitech,Storage Item #91,343.87,14,West,907.77,Corporate,Second Class,Washington,Storage
+Furniture,Los Angeles,Customer 529,0,CA-2023-330942,HP,Bookcases Item #20,237.08,7,West,2551.06,Corporate,First Class,California,Bookcases
+Office Supplies,Seattle,Customer 574,0.1,CA-2023-446085,Logitech,Binders Item #57,-5.37,3,West,2584.66,Corporate,Second Class,Washington,Binders
+Technology,Atlanta,Customer 106,0.7,CA-2023-171879,Canon,Phones Item #44,94.75,14,South,570.45,Consumer,Same Day,Georgia,Phones
+Furniture,Seattle,Customer 348,0,CA-2023-910929,HP,Furnishings Item #36,511.05,8,West,1415.04,Home Office,First Class,Washington,Furnishings
+Office Supplies,Houston,Customer 905,0.7,CA-2023-460160,Brother,Binders Item #93,241.05,8,Central,1656.23,Home Office,Standard Class,Texas,Binders
+Technology,Miami,Customer 123,0,CA-2023-544121,Logitech,Copiers Item #36,128.09,5,South,2254.28,Consumer,Standard Class,Florida,Copiers
+Technology,Atlanta,Customer 833,0.1,CA-2023-898664,HP,Machines Item #19,-140.87,6,South,2707.79,Corporate,Same Day,Georgia,Machines
+Technology,Los Angeles,Customer 356,0,CA-2023-327689,Samsung,Phones Item #64,328.41,12,West,1875.07,Home Office,Second Class,California,Phones
+Technology,Atlanta,Customer 551,0.2,CA-2023-934379,Wilson Jones,Phones Item #10,732.46,4,South,2430.87,Home Office,First Class,Georgia,Phones
+Technology,Houston,Customer 102,0.1,CA-2023-922783,Global,Copiers Item #39,-58.24,9,Central,1563.34,Consumer,Same Day,Texas,Copiers
+Office Supplies,Atlanta,Customer 260,0.2,CA-2023-888471,Logitech,Storage Item #32,179.36,14,South,652.59,Corporate,Second Class,Georgia,Storage
+Technology,Atlanta,Customer 836,0,CA-2023-775880,Brother,Copiers Item #78,-51.58,14,South,509.25,Home Office,Standard Class,Georgia,Copiers
+Furniture,Los Angeles,Customer 129,0,CA-2023-276730,Global,Furnishings Item #94,-41.19,12,West,286.48,Consumer,Second Class,California,Furnishings
+Furniture,Chicago,Customer 402,0.2,CA-2023-263855,Brother,Furnishings Item #95,111.07,11,Central,387.24,Corporate,Same Day,Illinois,Furnishings
+Technology,Phoenix,Customer 983,0.7,CA-2023-937252,Wilson Jones,Phones Item #39,-50.34,13,West,970.07,Corporate,Second Class,Arizona,Phones
+Technology,Atlanta,Customer 126,0.45,CA-2023-787667,Canon,Copiers Item #39,140.02,12,South,2411.1,Corporate,Same Day,Georgia,Copiers
+Technology,Philadelphia,Customer 453,0,CA-2023-684423,Wilson Jones,Accessories Item #16,-389.21,5,East,2561.99,Corporate,Same Day,Pennsylvania,Accessories
+Office Supplies,Boston,Customer 337,0.7,CA-2023-414000,Global,Storage Item #77,155.6,7,East,714.52,Corporate,Second Class,Massachusetts,Storage
+Technology,Chicago,Customer 846,0.45,CA-2023-389649,Apple,Machines Item #49,98.5,12,Central,1123.65,Consumer,First Class,Illinois,Machines
+Office Supplies,Phoenix,Customer 168,0.7,CA-2023-625999,Samsung,Storage Item #39,-187.64,4,West,1432.51,Home Office,Standard Class,Arizona,Storage
+Furniture,Phoenix,Customer 119,0.1,CA-2023-123318,Brother,Chairs Item #58,-27.88,4,West,297.93,Corporate,Same Day,Arizona,Chairs
+Furniture,New York City,Customer 729,0.7,CA-2023-996541,Brother,Bookcases Item #23,953.97,8,East,2410.08,Home Office,Standard Class,New York,Bookcases
+Office Supplies,Chicago,Customer 255,0.2,CA-2023-252028,HP,Labels Item #15,-174.06,10,Central,2851.47,Corporate,First Class,Illinois,Labels
+Furniture,Atlanta,Customer 897,0.45,CA-2023-343777,Brother,Furnishings Item #54,-266.67,10,South,2965.99,Consumer,Same Day,Georgia,Furnishings
+Furniture,Los Angeles,Customer 189,0.1,CA-2023-555793,Canon,Chairs Item #57,343.31,10,West,1517.5,Corporate,Second Class,California,Chairs
+Office Supplies,Phoenix,Customer 391,0.7,CA-2023-631100,Samsung,Appliances Item #87,25.35,12,West,117.39,Consumer,Standard Class,Arizona,Appliances
+Furniture,Houston,Customer 364,0.7,CA-2023-663244,Global,Bookcases Item #56,133.94,5,Central,605.32,Corporate,Standard Class,Texas,Bookcases
+Furniture,Philadelphia,Customer 405,0.2,CA-2023-719018,Apple,Bookcases Item #19,-203.83,7,East,1305.02,Home Office,Second Class,Pennsylvania,Bookcases
+Office Supplies,Houston,Customer 134,0.1,CA-2023-514471,HP,Labels Item #20,38.85,14,Central,289.76,Consumer,Standard Class,Texas,Labels
+Office Supplies,Los Angeles,Customer 188,0.7,CA-2023-506927,Samsung,Appliances Item #67,30.45,4,West,241.08,Home Office,First Class,California,Appliances
+Office Supplies,Atlanta,Customer 252,0.7,CA-2023-552179,Wilson Jones,Binders Item #43,608.74,13,South,2325.74,Corporate,Same Day,Georgia,Binders
+Furniture,New York City,Customer 987,0.45,CA-2023-638093,Avery,Tables Item #48,41.77,3,East,150.09,Corporate,Same Day,New York,Tables
+Technology,Los Angeles,Customer 465,0.1,CA-2023-364556,Samsung,Accessories Item #98,351.62,13,West,1644.63,Consumer,Standard Class,California,Accessories
+Furniture,Boston,Customer 193,0.1,CA-2023-214996,Samsung,Chairs Item #52,-157.72,1,East,2560.89,Home Office,First Class,Massachusetts,Chairs
+Office Supplies,Seattle,Customer 168,0,CA-2023-810375,Samsung,Paper Item #62,-99.89,7,West,2335.21,Consumer,Same Day,Washington,Paper
+Furniture,Miami,Customer 582,0,CA-2023-113192,Apple,Tables Item #64,21.24,9,South,54.51,Home Office,Second Class,Florida,Tables
+Office Supplies,Boston,Customer 908,0,CA-2023-920988,Brother,Labels Item #11,-17.44,7,East,112.37,Corporate,First Class,Massachusetts,Labels
+Furniture,Philadelphia,Customer 414,0.1,CA-2023-275165,Global,Furnishings Item #67,203.06,12,East,1962.81,Home Office,Second Class,Pennsylvania,Furnishings
+Technology,Philadelphia,Customer 937,0,CA-2023-129437,Logitech,Phones Item #96,285.12,7,East,1643.67,Consumer,Standard Class,Pennsylvania,Phones
+Office Supplies,Boston,Customer 394,0.2,CA-2023-244116,Canon,Paper Item #85,73.61,3,East,393.54,Consumer,Second Class,Massachusetts,Paper
+Office Supplies,Philadelphia,Customer 710,0,CA-2023-801183,Global,Art Item #93,8.02,7,East,1821.73,Home Office,Second Class,Pennsylvania,Art
+Office Supplies,New York City,Customer 459,0.1,CA-2023-856194,Logitech,Appliances Item #18,337.91,5,East,1983.03,Consumer,Standard Class,New York,Appliances
+Office Supplies,Seattle,Customer 971,0.7,CA-2023-591949,Apple,Labels Item #86,229.66,10,West,2336.12,Home Office,Second Class,Washington,Labels
+Office Supplies,Philadelphia,Customer 803,0.1,CA-2023-591575,Logitech,Storage Item #52,987.55,2,East,2927.43,Home Office,First Class,Pennsylvania,Storage
+Furniture,Chicago,Customer 913,0.45,CA-2023-810194,Global,Furnishings Item #45,-185.5,9,Central,1278,Corporate,Standard Class,Illinois,Furnishings
+Furniture,Atlanta,Customer 686,0.2,CA-2023-418257,Wilson Jones,Chairs Item #88,82.53,3,South,1252.87,Home Office,Standard Class,Georgia,Chairs
+Technology,Boston,Customer 769,0.7,CA-2023-854556,Canon,Accessories Item #54,19.06,3,East,105.57,Corporate,Second Class,Massachusetts,Accessories
+Office Supplies,Boston,Customer 200,0.1,CA-2023-538506,HP,Paper Item #53,72.46,5,East,376.2,Consumer,First Class,Massachusetts,Paper
+Furniture,Seattle,Customer 415,0.7,CA-2023-571604,Samsung,Tables Item #18,328.4,6,West,2083.96,Home Office,Second Class,Washington,Tables
+Furniture,Los Angeles,Customer 126,0.7,CA-2023-231911,HP,Furnishings Item #12,-10.57,1,West,497.77,Home Office,Second Class,California,Furnishings
+Technology,New York City,Customer 997,0.1,CA-2023-981070,Canon,Accessories Item #21,39.25,10,East,425.45,Corporate,First Class,New York,Accessories
+Office Supplies,New York City,Customer 507,0.7,CA-2023-108168,Brother,Storage Item #39,265.93,6,East,2397.48,Corporate,First Class,New York,Storage
+Office Supplies,Philadelphia,Customer 215,0.1,CA-2023-376311,Logitech,Storage Item #71,522.8,7,East,1616.87,Consumer,Standard Class,Pennsylvania,Storage
+Furniture,Seattle,Customer 597,0.45,CA-2023-674094,Canon,Chairs Item #85,414.81,8,West,1710.65,Corporate,Standard Class,Washington,Chairs
+Office Supplies,Boston,Customer 138,0.1,CA-2023-757276,Apple,Art Item #76,-6.22,3,East,396.14,Home Office,Standard Class,Massachusetts,Art
+Furniture,Los Angeles,Customer 421,0,CA-2023-152331,Apple,Chairs Item #91,-348.29,12,West,1902.94,Home Office,Second Class,California,Chairs
+Office Supplies,Miami,Customer 176,0.1,CA-2023-958065,Global,Storage Item #36,604.77,2,South,2302.3,Corporate,First Class,Florida,Storage
+Furniture,Phoenix,Customer 465,0.2,CA-2023-356308,Avery,Furnishings Item #43,-71.45,2,West,964.69,Home Office,Standard Class,Arizona,Furnishings
+Technology,Chicago,Customer 837,0.2,CA-2024-862084,HP,Machines Item #62,-54.54,2,Central,2470.23,Corporate,Second Class,Illinois,Machines
+Technology,New York City,Customer 330,0.2,CA-2023-882891,Wilson Jones,Accessories Item #48,-74.68,10,East,2750.36,Corporate,Second Class,New York,Accessories
+Furniture,Los Angeles,Customer 570,0.1,CA-2023-642287,Wilson Jones,Furnishings Item #41,310.29,13,West,2656.57,Corporate,First Class,California,Furnishings
+Office Supplies,Los Angeles,Customer 244,0.2,CA-2023-611844,Wilson Jones,Labels Item #46,335.08,4,West,1905.67,Home Office,First Class,California,Labels
+Technology,Seattle,Customer 994,0,CA-2023-182279,HP,Machines Item #71,-40.45,3,West,597.82,Corporate,Standard Class,Washington,Machines
+Office Supplies,Miami,Customer 570,0.45,CA-2023-375833,Logitech,Paper Item #20,442.35,11,South,1446.16,Corporate,Second Class,Florida,Paper
+Technology,Seattle,Customer 186,0.7,CA-2023-340997,Samsung,Machines Item #86,-185,10,West,1580.07,Home Office,Same Day,Washington,Machines
+Furniture,Miami,Customer 179,0.45,CA-2023-535689,Logitech,Tables Item #45,519.58,3,South,1411.7,Corporate,Same Day,Florida,Tables
+Furniture,Boston,Customer 728,0.1,CA-2023-871205,HP,Tables Item #69,412.2,10,East,2021.62,Consumer,First Class,Massachusetts,Tables
+Furniture,Phoenix,Customer 374,0.7,CA-2023-783924,Canon,Bookcases Item #34,-65.13,4,West,1935.14,Consumer,Standard Class,Arizona,Bookcases
+Furniture,Chicago,Customer 829,0,CA-2023-826616,Apple,Furnishings Item #74,-1.11,13,Central,806.57,Home Office,Second Class,Illinois,Furnishings
+Office Supplies,Chicago,Customer 345,0.1,CA-2023-103164,HP,Storage Item #88,95.3,5,Central,1201.26,Consumer,Standard Class,Illinois,Storage
+Technology,Miami,Customer 433,0.45,CA-2023-433255,Samsung,Accessories Item #37,219.52,6,South,649.88,Home Office,First Class,Florida,Accessories
+Office Supplies,New York City,Customer 354,0.2,CA-2023-462319,HP,Storage Item #96,-41.73,8,East,1531.71,Home Office,Second Class,New York,Storage
+Technology,Seattle,Customer 742,0,CA-2023-576108,Apple,Copiers Item #24,992.43,8,West,2791.9,Consumer,Same Day,Washington,Copiers
+Technology,Chicago,Customer 641,0.7,CA-2023-703725,Samsung,Machines Item #62,-1.16,12,Central,1760.91,Corporate,Same Day,Illinois,Machines
+Technology,Seattle,Customer 859,0,CA-2023-496764,Canon,Machines Item #24,-153.85,10,West,2310.51,Consumer,First Class,Washington,Machines
+Office Supplies,Philadelphia,Customer 647,0.7,CA-2023-556541,Apple,Art Item #68,-76.71,3,East,1618.74,Consumer,Second Class,Pennsylvania,Art
+Technology,Los Angeles,Customer 944,0.45,CA-2023-367325,Canon,Copiers Item #24,-84.24,10,West,1922.93,Consumer,Same Day,California,Copiers
+Office Supplies,Miami,Customer 544,0.7,CA-2023-891535,HP,Binders Item #97,599.3,1,South,1536.7,Consumer,Standard Class,Florida,Binders
+Office Supplies,Seattle,Customer 259,0,CA-2023-865760,Canon,Paper Item #68,-87.8,1,West,1627.21,Corporate,Standard Class,Washington,Paper
+Technology,Philadelphia,Customer 674,0.7,CA-2023-775344,Global,Machines Item #91,-143.65,13,East,1510.04,Consumer,First Class,Pennsylvania,Machines
+Office Supplies,Atlanta,Customer 590,0.1,CA-2023-554373,HP,Paper Item #14,96.51,6,South,812.14,Consumer,Standard Class,Georgia,Paper
+Office Supplies,New York City,Customer 569,0.1,CA-2023-604436,Logitech,Binders Item #82,-136.22,10,East,1159.02,Consumer,Second Class,New York,Binders
+Office Supplies,Los Angeles,Customer 975,0.45,CA-2023-128180,HP,Storage Item #76,-141.91,1,West,2478.09,Home Office,Same Day,California,Storage
+Furniture,Boston,Customer 954,0.7,CA-2023-690813,HP,Tables Item #71,-61.48,13,East,620.6,Consumer,Second Class,Massachusetts,Tables
+Technology,Miami,Customer 625,0.1,CA-2023-649949,Logitech,Copiers Item #76,-93.8,7,South,1262.77,Consumer,Standard Class,Florida,Copiers
+Furniture,Boston,Customer 178,0.45,CA-2023-276587,Global,Tables Item #36,-125.51,5,East,1486.89,Consumer,Standard Class,Massachusetts,Tables
+Technology,Atlanta,Customer 645,0.2,CA-2023-261007,Wilson Jones,Machines Item #31,31.82,2,South,177.71,Home Office,First Class,Georgia,Machines
+Office Supplies,Phoenix,Customer 832,0.45,CA-2023-862905,Apple,Labels Item #69,506.97,11,West,1737.36,Consumer,Same Day,Arizona,Labels
+Office Supplies,New York City,Customer 541,0.1,CA-2023-733611,Global,Storage Item #85,-34.88,5,East,2730.9,Home Office,Second Class,New York,Storage
+Furniture,Boston,Customer 742,0.2,CA-2023-411874,Wilson Jones,Tables Item #84,20.32,3,East,70.92,Home Office,Standard Class,Massachusetts,Tables
+Office Supplies,Phoenix,Customer 720,0,CA-2023-447873,Global,Appliances Item #82,-30.22,12,West,2822.83,Corporate,First Class,Arizona,Appliances
+Technology,Boston,Customer 836,0,CA-2023-917071,Logitech,Accessories Item #31,78.99,5,East,844.5,Corporate,Standard Class,Massachusetts,Accessories
+Technology,Chicago,Customer 892,0.45,CA-2023-694376,Apple,Accessories Item #46,-546.26,14,Central,2992.42,Corporate,Same Day,Illinois,Accessories
+Office Supplies,Phoenix,Customer 600,0.2,CA-2023-309768,Logitech,Paper Item #56,355.84,6,West,1368.4,Corporate,Same Day,Arizona,Paper
+Office Supplies,Miami,Customer 330,0,CA-2023-533523,Apple,Appliances Item #27,-229.61,5,South,1529.2,Corporate,Standard Class,Florida,Appliances
+Office Supplies,Phoenix,Customer 918,0,CA-2023-903416,Global,Art Item #47,-429.22,6,West,2675.91,Consumer,Second Class,Arizona,Art
+Technology,Atlanta,Customer 707,0.45,CA-2023-426405,Brother,Phones Item #30,430.6,8,South,1240.16,Home Office,First Class,Georgia,Phones
+Technology,Miami,Customer 929,0,CA-2023-404889,Wilson Jones,Phones Item #94,688.2,5,South,2283.99,Corporate,Standard Class,Florida,Phones
+Office Supplies,Los Angeles,Customer 311,0.1,CA-2023-800806,Canon,Binders Item #60,449.98,2,West,2569.01,Home Office,First Class,California,Binders
+Technology,Phoenix,Customer 861,0.7,CA-2023-724328,Wilson Jones,Accessories Item #92,75.26,10,West,946.36,Consumer,Second Class,Arizona,Accessories
+Office Supplies,Los Angeles,Customer 653,0.1,CA-2023-433301,Brother,Labels Item #32,184.62,5,West,836.12,Home Office,First Class,California,Labels
+Furniture,Boston,Customer 471,0.2,CA-2023-435517,Avery,Furnishings Item #33,241.13,7,East,676.37,Corporate,Same Day,Massachusetts,Furnishings
+Technology,Chicago,Customer 324,0.45,CA-2023-491451,Avery,Accessories Item #12,-8.91,2,Central,73.1,Corporate,Same Day,Illinois,Accessories
+Technology,Chicago,Customer 583,0,CA-2023-691256,HP,Machines Item #34,671.44,12,Central,2965.81,Consumer,Standard Class,Illinois,Machines
+Office Supplies,Phoenix,Customer 875,0.7,CA-2024-481380,Logitech,Art Item #60,-114.75,12,West,668.7,Consumer,Same Day,Arizona,Art
+Office Supplies,New York City,Customer 662,0.2,CA-2023-740091,Avery,Binders Item #25,-73.76,13,East,449.55,Consumer,Standard Class,New York,Binders
+Technology,Chicago,Customer 419,0.45,CA-2023-812050,Global,Copiers Item #96,-7.41,12,Central,2936.39,Corporate,Second Class,Illinois,Copiers
+Office Supplies,Atlanta,Customer 671,0.2,CA-2023-914308,Canon,Appliances Item #85,-23.56,9,South,489.09,Home Office,Same Day,Georgia,Appliances
+Technology,Houston,Customer 373,0.7,CA-2023-196740,Canon,Copiers Item #78,-61.25,1,Central,948.92,Home Office,Second Class,Texas,Copiers
+Office Supplies,Miami,Customer 999,0.7,CA-2023-833390,Logitech,Appliances Item #79,501.64,14,South,1405.14,Home Office,Second Class,Florida,Appliances
+Office Supplies,Houston,Customer 885,0.45,CA-2023-505801,Logitech,Storage Item #13,-8.31,3,Central,1111.86,Corporate,Standard Class,Texas,Storage
+Technology,Seattle,Customer 306,0.1,CA-2023-865618,Global,Accessories Item #82,-249.08,14,West,2481.18,Home Office,Second Class,Washington,Accessories
+Furniture,Seattle,Customer 407,0.7,CA-2023-889718,HP,Tables Item #67,357.94,13,West,1226.34,Consumer,Standard Class,Washington,Tables
+Office Supplies,Boston,Customer 189,0.45,CA-2023-288557,Logitech,Labels Item #73,192,7,East,582.88,Consumer,Standard Class,Massachusetts,Labels
+Technology,Atlanta,Customer 960,0,CA-2023-157303,Brother,Phones Item #50,507.3,11,South,2161.3,Home Office,First Class,Georgia,Phones
+Office Supplies,Seattle,Customer 128,0,CA-2023-640083,Canon,Appliances Item #95,687.47,12,West,2039.07,Consumer,Same Day,Washington,Appliances
+Furniture,Atlanta,Customer 750,0.45,CA-2023-948219,HP,Tables Item #38,0.01,3,South,115.72,Home Office,Standard Class,Georgia,Tables
+Technology,Philadelphia,Customer 448,0,CA-2023-714034,Avery,Accessories Item #96,988.07,1,East,2587.43,Consumer,Standard Class,Pennsylvania,Accessories
+Technology,Atlanta,Customer 361,0.45,CA-2023-708383,Wilson Jones,Accessories Item #12,295.64,8,South,1404.14,Consumer,Standard Class,Georgia,Accessories
+Furniture,Houston,Customer 386,0,CA-2023-969026,Wilson Jones,Tables Item #16,204.8,14,Central,1513.22,Home Office,Second Class,Texas,Tables
+Technology,Miami,Customer 949,0.2,CA-2023-566635,Logitech,Phones Item #65,410.9,4,South,2622.72,Home Office,Second Class,Florida,Phones
+Furniture,Los Angeles,Customer 915,0,CA-2023-573231,Avery,Furnishings Item #39,-134.97,13,West,2843.51,Corporate,Standard Class,California,Furnishings
+Furniture,Miami,Customer 302,0.1,CA-2023-891114,Samsung,Chairs Item #13,-86.73,3,South,814.09,Corporate,Standard Class,Florida,Chairs
+Office Supplies,Philadelphia,Customer 417,0.2,CA-2023-863984,Logitech,Art Item #66,-426.7,8,East,2364.88,Corporate,Second Class,Pennsylvania,Art
+Technology,New York City,Customer 857,0.7,CA-2023-337155,Logitech,Machines Item #75,545.68,5,East,2660.68,Consumer,Standard Class,New York,Machines
+Furniture,New York City,Customer 157,0.7,CA-2023-372175,Global,Tables Item #13,223.53,13,East,613.97,Consumer,First Class,New York,Tables
+Furniture,Boston,Customer 817,0,CA-2023-571514,Brother,Bookcases Item #33,391.87,4,East,2874.19,Home Office,Standard Class,Massachusetts,Bookcases
+Technology,Chicago,Customer 499,0.45,CA-2023-625671,Avery,Copiers Item #65,952.54,8,Central,2749.56,Consumer,Second Class,Illinois,Copiers
+Office Supplies,Atlanta,Customer 428,0,CA-2023-182927,Avery,Paper Item #99,367.85,13,South,1102.2,Home Office,Standard Class,Georgia,Paper
+Furniture,Seattle,Customer 971,0.45,CA-2023-827666,Apple,Tables Item #76,521.82,7,West,2402.99,Home Office,First Class,Washington,Tables
+Technology,Atlanta,Customer 390,0.1,CA-2023-915957,HP,Copiers Item #49,792,7,South,2950.41,Home Office,Same Day,Georgia,Copiers
+Technology,Boston,Customer 992,0,CA-2023-307082,Samsung,Machines Item #44,386.82,1,East,2516.45,Corporate,Second Class,Massachusetts,Machines
+Furniture,Phoenix,Customer 770,0.7,CA-2023-830511,Samsung,Bookcases Item #42,-395.97,14,West,2856.93,Corporate,Second Class,Arizona,Bookcases
+Technology,Phoenix,Customer 587,0.45,CA-2023-273025,HP,Accessories Item #34,185.07,4,West,827.16,Corporate,Second Class,Arizona,Accessories
+Office Supplies,Houston,Customer 105,0.7,CA-2023-567063,Samsung,Storage Item #82,507.31,7,Central,2082.91,Corporate,First Class,Texas,Storage
+Technology,Los Angeles,Customer 704,0.7,CA-2023-859582,Canon,Accessories Item #40,-32.85,2,West,1922.39,Consumer,Same Day,California,Accessories
+Furniture,New York City,Customer 606,0.2,CA-2023-312726,HP,Bookcases Item #18,-141.79,8,East,2314.61,Corporate,First Class,New York,Bookcases
+Furniture,Chicago,Customer 909,0.45,CA-2023-483146,Global,Tables Item #41,886.7,4,Central,2303.02,Consumer,Same Day,Illinois,Tables
+Technology,Los Angeles,Customer 460,0.45,CA-2023-964381,Brother,Accessories Item #77,-113.56,2,West,1525.69,Home Office,Second Class,California,Accessories
+Furniture,Boston,Customer 207,0.45,CA-2023-337727,Brother,Tables Item #57,275.99,11,East,1505.27,Home Office,Same Day,Massachusetts,Tables
+Office Supplies,Houston,Customer 226,0.45,CA-2023-345524,Apple,Storage Item #14,301.49,1,Central,839.37,Corporate,Standard Class,Texas,Storage
+Furniture,Atlanta,Customer 697,0.45,CA-2023-369830,Brother,Bookcases Item #43,1038.69,1,South,2958.26,Home Office,Same Day,Georgia,Bookcases
+Technology,Phoenix,Customer 301,0.2,CA-2023-600030,Brother,Machines Item #88,603.57,12,West,1865.9,Consumer,First Class,Arizona,Machines
+Technology,Miami,Customer 475,0.1,CA-2023-502174,Avery,Phones Item #85,607.62,7,South,1917.98,Home Office,First Class,Florida,Phones
+Office Supplies,Miami,Customer 685,0.45,CA-2023-391860,Apple,Storage Item #21,-9.52,4,South,922.55,Home Office,First Class,Florida,Storage
+Technology,Philadelphia,Customer 569,0.45,CA-2023-287496,Wilson Jones,Phones Item #73,-226.19,8,East,1363.39,Consumer,Second Class,Pennsylvania,Phones
+Office Supplies,Philadelphia,Customer 271,0,CA-2023-870957,Brother,Storage Item #78,652.73,9,East,1985.57,Home Office,Standard Class,Pennsylvania,Storage
+Furniture,Atlanta,Customer 350,0.7,CA-2023-360723,Brother,Chairs Item #43,746.02,13,South,1943.65,Corporate,Standard Class,Georgia,Chairs
+Technology,Chicago,Customer 342,0.45,CA-2023-211048,Brother,Machines Item #75,356.69,13,Central,1334.81,Home Office,Standard Class,Illinois,Machines
+Office Supplies,Los Angeles,Customer 472,0.7,CA-2023-227538,Samsung,Art Item #17,-5.5,2,West,1503.18,Corporate,Same Day,California,Art
+Furniture,Boston,Customer 533,0.2,CA-2023-469523,HP,Furnishings Item #40,163.63,12,East,662.9,Home Office,Standard Class,Massachusetts,Furnishings
+Office Supplies,Philadelphia,Customer 410,0.1,CA-2023-310138,HP,Paper Item #15,621.28,13,East,2603.47,Home Office,Standard Class,Pennsylvania,Paper
+Furniture,Philadelphia,Customer 850,0.1,CA-2023-575927,Logitech,Furnishings Item #98,129.73,8,East,527.71,Consumer,First Class,Pennsylvania,Furnishings
+Office Supplies,Boston,Customer 210,0.2,CA-2023-405777,Global,Paper Item #75,632.3,10,East,2512.13,Consumer,Same Day,Massachusetts,Paper
+Office Supplies,Chicago,Customer 394,0.7,CA-2023-760328,Brother,Binders Item #72,-15.71,3,Central,91.41,Corporate,Second Class,Illinois,Binders
+Office Supplies,Philadelphia,Customer 715,0,CA-2023-256809,Global,Art Item #40,-86.75,12,East,737.25,Corporate,Second Class,Pennsylvania,Art
+Office Supplies,Miami,Customer 636,0.1,CA-2023-546197,Wilson Jones,Binders Item #15,-191.9,7,South,1833.44,Home Office,Standard Class,Florida,Binders
+Technology,Atlanta,Customer 507,0,CA-2023-572765,Brother,Copiers Item #41,128.82,14,South,1022.17,Consumer,Same Day,Georgia,Copiers
+Furniture,Philadelphia,Customer 629,0.1,CA-2023-581344,Logitech,Furnishings Item #48,-249.52,8,East,2799.64,Corporate,Second Class,Pennsylvania,Furnishings
+Office Supplies,Los Angeles,Customer 354,0.45,CA-2023-615809,Apple,Binders Item #78,-279.71,9,West,1530.43,Corporate,Second Class,California,Binders
+Furniture,Seattle,Customer 671,0.2,CA-2023-928069,Avery,Furnishings Item #29,-54,3,West,2397.51,Corporate,Same Day,Washington,Furnishings
+Furniture,Los Angeles,Customer 763,0.45,CA-2023-834680,Brother,Tables Item #37,291.71,14,West,1283.37,Corporate,Same Day,California,Tables
+Furniture,Los Angeles,Customer 749,0,CA-2023-140203,Global,Furnishings Item #90,253.61,13,West,776.01,Home Office,Standard Class,California,Furnishings
+Office Supplies,Seattle,Customer 136,0.1,CA-2023-306024,Global,Art Item #72,77.59,1,West,1079.44,Consumer,Same Day,Washington,Art
+Office Supplies,New York City,Customer 885,0.45,CA-2023-161073,Apple,Paper Item #34,995.58,13,East,2876.48,Home Office,Standard Class,New York,Paper
+Technology,Chicago,Customer 585,0.45,CA-2023-409525,Avery,Copiers Item #71,-20.22,7,Central,391.25,Home Office,First Class,Illinois,Copiers
+Technology,Houston,Customer 708,0.7,CA-2023-132431,Brother,Copiers Item #40,-136.65,13,Central,1161.94,Corporate,Same Day,Texas,Copiers
+Office Supplies,Philadelphia,Customer 864,0.7,CA-2023-797640,Apple,Storage Item #16,37.83,14,East,1669.71,Corporate,Standard Class,Pennsylvania,Storage
+Furniture,New York City,Customer 337,0.7,CA-2023-273933,Canon,Chairs Item #18,-431.6,8,East,2434.14,Corporate,Same Day,New York,Chairs
+Technology,Miami,Customer 142,0.45,CA-2023-622367,Brother,Machines Item #40,341.66,1,South,1638.72,Home Office,First Class,Florida,Machines
+Furniture,Atlanta,Customer 898,0.1,CA-2023-934137,HP,Furnishings Item #36,-92.51,6,South,466.08,Consumer,First Class,Georgia,Furnishings
+Technology,Seattle,Customer 769,0.7,CA-2023-370097,Wilson Jones,Copiers Item #69,-6.9,8,West,87.07,Consumer,Second Class,Washington,Copiers
+Furniture,Phoenix,Customer 365,0,CA-2023-579525,Global,Furnishings Item #15,-119.82,3,West,724.36,Home Office,Same Day,Arizona,Furnishings
+Office Supplies,Houston,Customer 379,0.7,CA-2023-955511,Canon,Labels Item #90,-45.47,8,Central,1194.21,Corporate,First Class,Texas,Labels
+Furniture,Atlanta,Customer 914,0.2,CA-2023-144274,Wilson Jones,Bookcases Item #84,-28.7,4,South,171.77,Home Office,Same Day,Georgia,Bookcases
+Office Supplies,Atlanta,Customer 263,0.7,CA-2023-133228,Samsung,Labels Item #24,674.04,11,South,2497.71,Home Office,Second Class,Georgia,Labels
+Technology,Boston,Customer 502,0.45,CA-2023-612985,Wilson Jones,Machines Item #15,50.59,13,East,232.96,Home Office,Same Day,Massachusetts,Machines
+Office Supplies,New York City,Customer 787,0.1,CA-2023-749792,Wilson Jones,Paper Item #60,447.95,10,East,1297.75,Corporate,First Class,New York,Paper
+Office Supplies,Phoenix,Customer 654,0.7,CA-2023-602577,HP,Labels Item #41,-340.96,9,West,1779.55,Home Office,First Class,Arizona,Labels
+Furniture,Seattle,Customer 241,0.45,CA-2023-427982,Avery,Chairs Item #84,-217.09,9,West,1126.46,Corporate,Same Day,Washington,Chairs
+Furniture,Boston,Customer 539,0.2,CA-2023-983878,Samsung,Furnishings Item #68,-167.7,7,East,1039.14,Consumer,Same Day,Massachusetts,Furnishings
+Furniture,Miami,Customer 612,0.7,CA-2023-168948,HP,Bookcases Item #96,67.17,2,South,280.61,Consumer,First Class,Florida,Bookcases
+Technology,Los Angeles,Customer 834,0.2,CA-2023-686602,Canon,Phones Item #60,398.38,4,West,1128.11,Home Office,First Class,California,Phones
+Furniture,Seattle,Customer 699,0.2,CA-2023-574455,HP,Bookcases Item #98,110.64,2,West,332.45,Consumer,Standard Class,Washington,Bookcases
+Office Supplies,Miami,Customer 985,0.1,CA-2023-600195,Logitech,Paper Item #95,733.4,7,South,2253.26,Home Office,Same Day,Florida,Paper
+Office Supplies,Los Angeles,Customer 764,0.7,CA-2023-353988,Brother,Labels Item #86,-141.71,13,West,1623.59,Home Office,First Class,California,Labels
+Technology,Philadelphia,Customer 491,0,CA-2023-340975,Canon,Machines Item #88,299.52,4,East,2377.62,Corporate,Same Day,Pennsylvania,Machines
+Technology,Philadelphia,Customer 329,0.2,CA-2023-291058,Logitech,Phones Item #62,54.61,14,East,931.18,Consumer,First Class,Pennsylvania,Phones
+Furniture,Houston,Customer 322,0.7,CA-2023-749744,Logitech,Furnishings Item #79,40.35,4,Central,1041.43,Corporate,Standard Class,Texas,Furnishings
+Office Supplies,Seattle,Customer 495,0.7,CA-2023-311045,Wilson Jones,Art Item #23,70.15,9,West,254.23,Corporate,Second Class,Washington,Art
+Office Supplies,New York City,Customer 874,0.45,CA-2023-916376,Apple,Paper Item #33,319.71,8,East,986.39,Consumer,First Class,New York,Paper
+Furniture,Seattle,Customer 107,0.7,CA-2023-345554,Brother,Tables Item #48,142.35,9,West,479.35,Corporate,Standard Class,Washington,Tables
+Furniture,Seattle,Customer 674,0.2,CA-2023-282961,Wilson Jones,Furnishings Item #96,-149.89,9,West,1032.62,Consumer,Second Class,Washington,Furnishings
+Technology,Philadelphia,Customer 417,0.45,CA-2023-911159,Wilson Jones,Machines Item #87,-37.05,1,East,647.74,Consumer,Standard Class,Pennsylvania,Machines
+Technology,Phoenix,Customer 775,0,CA-2023-861707,Avery,Phones Item #52,-199.03,10,West,1821.34,Home Office,First Class,Arizona,Phones
+Furniture,Philadelphia,Customer 318,0.7,CA-2023-439788,Samsung,Chairs Item #78,654.91,3,East,1840.4,Home Office,First Class,Pennsylvania,Chairs
+Office Supplies,Boston,Customer 197,0.45,CA-2023-748010,Brother,Art Item #68,451.17,1,East,1220.06,Home Office,Standard Class,Massachusetts,Art
+Office Supplies,Atlanta,Customer 715,0.45,CA-2023-400782,Global,Labels Item #58,213.94,10,South,1336.05,Home Office,Same Day,Georgia,Labels
+Furniture,Chicago,Customer 545,0.2,CA-2023-212898,Global,Tables Item #72,261.92,10,Central,678.06,Corporate,Same Day,Illinois,Tables
+Furniture,New York City,Customer 813,0.7,CA-2023-459223,Apple,Chairs Item #13,412.46,11,East,1239.49,Corporate,First Class,New York,Chairs
+Office Supplies,Boston,Customer 790,0.7,CA-2023-335708,Canon,Paper Item #43,14.04,9,East,959.67,Consumer,Second Class,Massachusetts,Paper
+Office Supplies,Atlanta,Customer 770,0.2,CA-2023-808519,Canon,Storage Item #10,350.94,5,South,2450.05,Corporate,Second Class,Georgia,Storage
+Office Supplies,Phoenix,Customer 927,0.2,CA-2023-979716,Global,Binders Item #28,87.78,11,West,391.25,Home Office,Same Day,Arizona,Binders
+Furniture,Miami,Customer 724,0.1,CA-2023-477214,Global,Furnishings Item #95,212.96,1,South,2262.97,Home Office,Same Day,Florida,Furnishings
+Office Supplies,Los Angeles,Customer 367,0.2,CA-2023-361999,Avery,Art Item #26,11.08,7,West,92.77,Corporate,Standard Class,California,Art
+Furniture,New York City,Customer 285,0.45,CA-2023-512452,Apple,Bookcases Item #29,833.73,13,East,2364.71,Corporate,First Class,New York,Bookcases
+Office Supplies,Phoenix,Customer 675,0.2,CA-2023-889623,Samsung,Art Item #55,642.16,13,West,2354.87,Consumer,Same Day,Arizona,Art
+Office Supplies,Houston,Customer 130,0.45,CA-2023-881906,Samsung,Storage Item #38,595.63,8,Central,2567.58,Corporate,Same Day,Texas,Storage
+Furniture,Los Angeles,Customer 387,0,CA-2023-179183,Global,Bookcases Item #70,200.06,14,West,2646.31,Corporate,Second Class,California,Bookcases
+Technology,Boston,Customer 657,0.2,CA-2023-823416,Samsung,Copiers Item #65,3.55,6,East,10.53,Home Office,Standard Class,Massachusetts,Copiers
+Furniture,New York City,Customer 496,0.7,CA-2023-758582,Apple,Furnishings Item #92,-404.62,3,East,2991.28,Corporate,First Class,New York,Furnishings
+Office Supplies,Chicago,Customer 660,0.2,CA-2023-658834,Avery,Labels Item #40,-2.29,2,Central,2170.94,Consumer,Same Day,Illinois,Labels
+Office Supplies,Phoenix,Customer 901,0.7,CA-2023-460217,Samsung,Labels Item #75,-69.46,2,West,1543.65,Home Office,Second Class,Arizona,Labels
+Furniture,Chicago,Customer 886,0,CA-2023-759769,Canon,Furnishings Item #30,-143.42,11,Central,1048.13,Consumer,Second Class,Illinois,Furnishings
+Office Supplies,New York City,Customer 396,0.45,CA-2023-282640,Avery,Storage Item #96,316.28,11,East,996.41,Corporate,Same Day,New York,Storage
+Office Supplies,Los Angeles,Customer 863,0.7,CA-2023-233860,Canon,Paper Item #34,-164.27,12,West,1761.29,Consumer,First Class,California,Paper
+Office Supplies,Chicago,Customer 910,0.7,CA-2023-416035,Logitech,Labels Item #23,-26.41,3,Central,135.78,Corporate,Standard Class,Illinois,Labels
+Office Supplies,Philadelphia,Customer 872,0,CA-2023-535949,Apple,Art Item #46,-141.43,3,East,2146.74,Consumer,Second Class,Pennsylvania,Art
+Office Supplies,New York City,Customer 928,0,CA-2023-163261,Brother,Labels Item #43,-138.05,6,East,1394.33,Consumer,Standard Class,New York,Labels
+Office Supplies,Philadelphia,Customer 202,0.1,CA-2023-750365,Brother,Appliances Item #18,-140.05,7,East,1037.77,Corporate,Second Class,Pennsylvania,Appliances
+Furniture,Miami,Customer 781,0.7,CA-2023-316694,Apple,Furnishings Item #15,-87.39,9,South,591.42,Home Office,Standard Class,Florida,Furnishings
+Office Supplies,Houston,Customer 988,0.45,CA-2023-706691,HP,Binders Item #18,-41.6,5,Central,1691.01,Consumer,Second Class,Texas,Binders
+Furniture,New York City,Customer 354,0,CA-2023-707525,Wilson Jones,Chairs Item #91,334.81,8,East,2359.73,Home Office,Standard Class,New York,Chairs
+Technology,Houston,Customer 452,0.2,CA-2023-147435,Apple,Copiers Item #21,649.49,9,Central,2315.6,Corporate,First Class,Texas,Copiers
+Office Supplies,Boston,Customer 237,0.1,CA-2023-731705,Apple,Binders Item #22,-54.71,14,East,1507.24,Consumer,Standard Class,Massachusetts,Binders
+Office Supplies,New York City,Customer 430,0.45,CA-2023-512130,Apple,Appliances Item #81,343.1,4,East,1252.11,Corporate,Second Class,New York,Appliances
+Technology,Miami,Customer 565,0.1,CA-2023-751243,Global,Phones Item #84,27.09,8,South,1174.81,Home Office,Same Day,Florida,Phones
+Office Supplies,Miami,Customer 499,0,CA-2023-378459,Brother,Labels Item #89,-250.82,8,South,1886.97,Consumer,Same Day,Florida,Labels
+Technology,Los Angeles,Customer 259,0,CA-2023-831799,Canon,Accessories Item #79,-58.23,13,West,296.97,Home Office,First Class,California,Accessories
+Technology,Boston,Customer 336,0.45,CA-2023-619441,Canon,Copiers Item #41,-201.52,7,East,1091.36,Corporate,Second Class,Massachusetts,Copiers
+Furniture,Atlanta,Customer 946,0,CA-2023-850901,Brother,Bookcases Item #90,627.86,4,South,1922.02,Consumer,Same Day,Georgia,Bookcases
+Furniture,Phoenix,Customer 169,0.45,CA-2023-460577,Canon,Bookcases Item #66,-17.49,11,West,389.95,Consumer,First Class,Arizona,Bookcases
+Technology,Boston,Customer 971,0.45,CA-2023-710769,Wilson Jones,Copiers Item #28,307.53,8,East,2359.56,Consumer,First Class,Massachusetts,Copiers
+Office Supplies,Houston,Customer 713,0.2,CA-2023-979250,Samsung,Labels Item #14,196.5,7,Central,992.8,Corporate,Same Day,Texas,Labels
+Office Supplies,Seattle,Customer 827,0,CA-2023-458526,Avery,Binders Item #70,3.19,12,West,70.78,Home Office,First Class,Washington,Binders
+Technology,Phoenix,Customer 554,0,CA-2023-280552,Samsung,Accessories Item #41,796.67,1,West,2576.37,Home Office,Standard Class,Arizona,Accessories
+Technology,Houston,Customer 953,0.7,CA-2023-785140,Avery,Accessories Item #86,-227.07,1,Central,2409.15,Home Office,First Class,Texas,Accessories
+Furniture,Miami,Customer 129,0,CA-2023-763493,Brother,Bookcases Item #83,44.46,6,South,2751.35,Corporate,Same Day,Florida,Bookcases
+Technology,New York City,Customer 655,0.2,CA-2023-482593,Canon,Copiers Item #96,219.77,14,East,2322.56,Corporate,Same Day,New York,Copiers
+Technology,Seattle,Customer 703,0.1,CA-2023-890098,Brother,Machines Item #50,1185.49,7,West,2990.53,Consumer,Standard Class,Washington,Machines
+Office Supplies,Houston,Customer 430,0.1,CA-2023-719250,Global,Storage Item #89,-104.18,5,Central,2906.62,Home Office,Second Class,Texas,Storage
+Furniture,Philadelphia,Customer 792,0.2,CA-2023-828047,Logitech,Furnishings Item #28,261.2,13,East,886.37,Home Office,Same Day,Pennsylvania,Furnishings
+Furniture,New York City,Customer 517,0.1,CA-2023-953356,Wilson Jones,Chairs Item #20,957.24,2,East,2647.59,Consumer,Same Day,New York,Chairs
+Office Supplies,Miami,Customer 685,0.7,CA-2023-647815,Brother,Labels Item #83,382.92,2,South,2760.45,Home Office,Same Day,Florida,Labels
+Technology,Boston,Customer 358,0.7,CA-2023-290062,HP,Machines Item #51,515.43,13,East,2348.67,Home Office,Same Day,Massachusetts,Machines
+Technology,Chicago,Customer 806,0.2,CA-2023-880355,Logitech,Phones Item #16,614.79,8,Central,1640.54,Consumer,Second Class,Illinois,Phones
+Technology,Chicago,Customer 550,0.45,CA-2023-340655,Avery,Machines Item #12,-152.13,9,Central,2859.83,Corporate,First Class,Illinois,Machines
+Office Supplies,Los Angeles,Customer 980,0.1,CA-2023-428587,Avery,Art Item #13,-76.96,2,West,1890.26,Consumer,Standard Class,California,Art
+Office Supplies,Los Angeles,Customer 162,0.45,CA-2023-669042,Global,Binders Item #99,-30.99,6,West,628.19,Home Office,First Class,California,Binders
+Office Supplies,Seattle,Customer 114,0.2,CA-2023-586332,HP,Art Item #11,12.44,14,West,125.07,Home Office,Second Class,Washington,Art
+Technology,Atlanta,Customer 843,0.7,CA-2023-755074,Canon,Machines Item #93,20.5,14,South,160.97,Consumer,First Class,Georgia,Machines
+Technology,Chicago,Customer 166,0.45,CA-2023-333608,Canon,Phones Item #66,90.92,5,Central,2344.1,Consumer,Second Class,Illinois,Phones
+Technology,Seattle,Customer 228,0.7,CA-2023-756052,Canon,Machines Item #43,553.37,5,West,1733.45,Consumer,Standard Class,Washington,Machines
+Furniture,Chicago,Customer 800,0.1,CA-2023-732619,Canon,Tables Item #92,-341.83,14,Central,2650.41,Corporate,Second Class,Illinois,Tables
+Office Supplies,Los Angeles,Customer 868,0.2,CA-2023-823492,HP,Labels Item #76,-327.15,3,West,2373.27,Consumer,Standard Class,California,Labels
+Furniture,Chicago,Customer 228,0,CA-2023-607582,Wilson Jones,Bookcases Item #54,452,1,Central,1315.6,Consumer,Second Class,Illinois,Bookcases
+Office Supplies,Seattle,Customer 217,0.2,CA-2023-563641,Canon,Appliances Item #41,-9.72,11,West,154.1,Corporate,Same Day,Washington,Appliances
+Office Supplies,Chicago,Customer 639,0.1,CA-2023-973278,Global,Paper Item #21,613.55,12,Central,2662.01,Consumer,Standard Class,Illinois,Paper
+Office Supplies,Miami,Customer 985,0.45,CA-2023-710177,HP,Binders Item #91,409.72,4,South,2891.28,Home Office,First Class,Florida,Binders
+Furniture,Phoenix,Customer 863,0,CA-2023-189228,Global,Chairs Item #62,939.83,6,West,2648.79,Home Office,Standard Class,Arizona,Chairs
+Furniture,New York City,Customer 607,0.45,CA-2023-850604,Global,Furnishings Item #86,-191.13,10,East,2098.99,Consumer,First Class,New York,Furnishings
+Office Supplies,Houston,Customer 260,0,CA-2023-677974,Logitech,Storage Item #14,-125.64,5,Central,932.98,Corporate,Second Class,Texas,Storage
+Technology,Boston,Customer 445,0.45,CA-2023-660741,Apple,Machines Item #43,236.02,4,East,850.76,Consumer,Second Class,Massachusetts,Machines
+Office Supplies,Seattle,Customer 878,0.45,CA-2023-341411,Global,Labels Item #16,827.76,8,West,2803.36,Consumer,Same Day,Washington,Labels
+Furniture,Atlanta,Customer 766,0,CA-2023-370410,Global,Tables Item #32,346.47,8,South,2914.92,Corporate,Same Day,Georgia,Tables
+Furniture,Boston,Customer 884,0.45,CA-2023-707216,Brother,Furnishings Item #90,877.24,13,East,2702.4,Consumer,Same Day,Massachusetts,Furnishings
+Technology,Phoenix,Customer 946,0,CA-2023-996787,Apple,Accessories Item #89,45.34,11,West,1128.81,Home Office,First Class,Arizona,Accessories
+Furniture,Phoenix,Customer 483,0.7,CA-2023-683360,HP,Furnishings Item #18,-179.58,3,West,1445.68,Corporate,Second Class,Arizona,Furnishings
+Technology,Phoenix,Customer 903,0.1,CA-2023-993977,Wilson Jones,Accessories Item #67,-21.74,4,West,265.59,Consumer,Second Class,Arizona,Accessories
+Office Supplies,Phoenix,Customer 310,0,CA-2023-802811,Canon,Art Item #69,120.6,13,West,303.02,Consumer,Second Class,Arizona,Art
+Office Supplies,Chicago,Customer 934,0.7,CA-2023-728730,HP,Binders Item #35,59.95,10,Central,2797.61,Home Office,Second Class,Illinois,Binders
+Office Supplies,Houston,Customer 364,0.45,CA-2023-310720,Avery,Labels Item #79,73.44,12,Central,193.9,Corporate,First Class,Texas,Labels
+Furniture,Chicago,Customer 170,0.45,CA-2023-896266,HP,Bookcases Item #79,-422.02,13,Central,2518.21,Corporate,First Class,Illinois,Bookcases
+Technology,Chicago,Customer 635,0,CA-2023-426267,Samsung,Machines Item #68,11.79,14,Central,51.83,Corporate,Second Class,Illinois,Machines
+Office Supplies,Houston,Customer 466,0.2,CA-2023-961121,Logitech,Paper Item #89,-134.87,14,Central,695.47,Consumer,Same Day,Texas,Paper
+Office Supplies,Phoenix,Customer 308,0.2,CA-2023-915137,Canon,Labels Item #71,-51.81,8,West,552.81,Corporate,Same Day,Arizona,Labels
+Technology,Atlanta,Customer 966,0,CA-2023-760780,Avery,Machines Item #55,-466.69,7,South,2425.31,Consumer,Same Day,Georgia,Machines
+Technology,New York City,Customer 850,0,CA-2023-895688,Wilson Jones,Copiers Item #65,3.39,14,East,45.77,Home Office,Second Class,New York,Copiers
+Furniture,New York City,Customer 683,0.2,CA-2023-721957,Global,Tables Item #22,521.18,12,East,2086.86,Home Office,Second Class,New York,Tables
+Office Supplies,Seattle,Customer 313,0,CA-2023-601610,Brother,Labels Item #39,245.47,6,West,817.37,Consumer,Same Day,Washington,Labels
+Office Supplies,Los Angeles,Customer 834,0,CA-2023-661667,Brother,Appliances Item #14,649.01,8,West,1773.46,Home Office,Second Class,California,Appliances
+Technology,Chicago,Customer 789,0.7,CA-2023-602542,Samsung,Phones Item #21,-140.92,1,Central,1932.47,Home Office,First Class,Illinois,Phones
+Office Supplies,Philadelphia,Customer 307,0,CA-2023-820849,Canon,Appliances Item #61,819.96,12,East,2733.15,Home Office,Standard Class,Pennsylvania,Appliances
+Office Supplies,Seattle,Customer 653,0.7,CA-2023-954679,Apple,Binders Item #44,324.43,9,West,2863.46,Consumer,Standard Class,Washington,Binders
+Furniture,Philadelphia,Customer 148,0.1,CA-2023-639910,Wilson Jones,Chairs Item #46,323.31,10,East,985.46,Consumer,Second Class,Pennsylvania,Chairs
+Technology,Houston,Customer 984,0.45,CA-2023-805603,Apple,Copiers Item #14,222.43,10,Central,695.11,Consumer,Same Day,Texas,Copiers
+Furniture,Chicago,Customer 132,0.45,CA-2023-983139,Brother,Furnishings Item #13,-140.63,2,Central,2229.98,Home Office,Standard Class,Illinois,Furnishings
+Technology,Boston,Customer 873,0.1,CA-2023-225351,HP,Phones Item #28,56.75,12,East,1550.18,Consumer,First Class,Massachusetts,Phones
+Technology,Chicago,Customer 221,0.2,CA-2023-375387,Wilson Jones,Machines Item #67,181.23,13,Central,1695.66,Home Office,Same Day,Illinois,Machines
+Office Supplies,Miami,Customer 135,0.45,CA-2023-937302,Samsung,Art Item #75,274.45,4,South,2035.89,Corporate,Second Class,Florida,Art
+Furniture,Boston,Customer 360,0.1,CA-2023-412394,Wilson Jones,Tables Item #93,-58.26,12,East,917.75,Corporate,Second Class,Massachusetts,Tables
+Furniture,Houston,Customer 662,0.1,CA-2023-612541,Samsung,Chairs Item #99,-76.6,7,Central,591.46,Home Office,First Class,Texas,Chairs
+Office Supplies,Philadelphia,Customer 809,0.45,CA-2023-913908,Apple,Storage Item #73,111,11,East,324.06,Corporate,First Class,Pennsylvania,Storage
+Office Supplies,Boston,Customer 637,0.45,CA-2023-498104,Samsung,Appliances Item #43,-74.33,2,East,502.17,Home Office,First Class,Massachusetts,Appliances
+Office Supplies,Seattle,Customer 481,0,CA-2023-347998,Apple,Labels Item #80,-384.99,14,West,2859.72,Home Office,Same Day,Washington,Labels
+Technology,Los Angeles,Customer 856,0.7,CA-2023-318028,Wilson Jones,Accessories Item #57,-280.33,6,West,2530.31,Home Office,Same Day,California,Accessories
+Technology,Houston,Customer 999,0.45,CA-2023-845208,Apple,Accessories Item #24,595.34,7,Central,2116,Consumer,Second Class,Texas,Accessories
+Technology,Chicago,Customer 268,0.2,CA-2023-868587,Samsung,Machines Item #72,-157.62,9,Central,1604.27,Home Office,First Class,Illinois,Machines
+Office Supplies,Phoenix,Customer 433,0.45,CA-2023-179902,Samsung,Storage Item #11,-242.99,13,West,1487.18,Home Office,Same Day,Arizona,Storage
+Office Supplies,Philadelphia,Customer 596,0.2,CA-2023-983148,Wilson Jones,Storage Item #41,-254.74,9,East,2600.34,Consumer,Standard Class,Pennsylvania,Storage
+Office Supplies,Los Angeles,Customer 411,0.1,CA-2023-421881,Avery,Appliances Item #29,356.22,1,West,954.74,Home Office,Same Day,California,Appliances
+Office Supplies,Boston,Customer 966,0.2,CA-2023-665722,Samsung,Storage Item #52,261.98,7,East,2134.87,Consumer,First Class,Massachusetts,Storage
+Technology,Miami,Customer 205,0,CA-2023-414870,Avery,Machines Item #78,-189.98,9,South,1982.88,Consumer,Standard Class,Florida,Machines
+Furniture,Seattle,Customer 607,0.2,CA-2023-349752,Canon,Chairs Item #73,-15.91,6,West,1267.97,Home Office,Same Day,Washington,Chairs
+Technology,Chicago,Customer 907,0,CA-2023-152812,Samsung,Copiers Item #44,19.7,5,Central,1426.06,Home Office,Standard Class,Illinois,Copiers
+Technology,Phoenix,Customer 310,0.1,CA-2023-624706,Avery,Phones Item #71,589.2,11,West,1624.92,Corporate,First Class,Arizona,Phones
+Office Supplies,Los Angeles,Customer 311,0.1,CA-2023-550822,Avery,Paper Item #67,888.83,3,West,2976.58,Consumer,Standard Class,California,Paper
+Technology,Atlanta,Customer 700,0.7,CA-2023-441977,Canon,Machines Item #84,291.91,12,South,870.29,Corporate,Second Class,Georgia,Machines
+Technology,Atlanta,Customer 285,0.7,CA-2023-516377,Global,Accessories Item #59,-404.54,13,South,2563.22,Corporate,Same Day,Georgia,Accessories
+Furniture,Houston,Customer 747,0.1,CA-2023-900251,Apple,Tables Item #24,268.48,2,Central,2793.47,Consumer,First Class,Texas,Tables
+Office Supplies,Atlanta,Customer 958,0.1,CA-2023-632652,Logitech,Appliances Item #62,-122.3,1,South,1438.87,Corporate,First Class,Georgia,Appliances
+Office Supplies,Houston,Customer 714,0.45,CA-2023-542626,HP,Art Item #35,580.57,5,Central,2356.63,Corporate,First Class,Texas,Art
+Office Supplies,Seattle,Customer 213,0.1,CA-2023-473106,Logitech,Art Item #32,887.52,7,West,2402.76,Corporate,Same Day,Washington,Art
+Office Supplies,Boston,Customer 370,0.7,CA-2023-245772,Samsung,Art Item #56,-157.2,9,East,2818.2,Corporate,First Class,Massachusetts,Art
+Furniture,New York City,Customer 575,0.1,CA-2023-261436,Canon,Tables Item #37,671.37,14,East,2580.39,Consumer,Standard Class,New York,Tables
+Technology,Los Angeles,Customer 783,0,CA-2023-192089,Brother,Machines Item #11,-193.87,10,West,1039.09,Home Office,Second Class,California,Machines
+Technology,Boston,Customer 691,0.1,CA-2023-238695,Avery,Copiers Item #52,445.73,10,East,1242.36,Corporate,Same Day,Massachusetts,Copiers
+Office Supplies,New York City,Customer 798,0.2,CA-2023-787520,Logitech,Art Item #64,96.67,3,East,1814.14,Home Office,Second Class,New York,Art
+Furniture,Chicago,Customer 663,0.45,CA-2023-968358,HP,Tables Item #17,-10.07,2,Central,1844.14,Corporate,Same Day,Illinois,Tables
+Office Supplies,Boston,Customer 368,0.7,CA-2023-729736,Brother,Art Item #15,585.9,13,East,2949.36,Home Office,Standard Class,Massachusetts,Art
+Office Supplies,Boston,Customer 677,0,CA-2023-195264,HP,Storage Item #65,190.5,5,East,1245.92,Corporate,Second Class,Massachusetts,Storage
+Technology,Phoenix,Customer 875,0.45,CA-2023-678839,Samsung,Copiers Item #15,28.71,1,West,926,Consumer,First Class,Arizona,Copiers
+Office Supplies,Houston,Customer 234,0.7,CA-2023-262744,Canon,Storage Item #14,1125.28,2,Central,2954.8,Corporate,Standard Class,Texas,Storage
+Office Supplies,Atlanta,Customer 515,0.7,CA-2023-298140,Apple,Binders Item #53,-155.73,13,South,2521.03,Consumer,Standard Class,Georgia,Binders
+Office Supplies,Boston,Customer 204,0.7,CA-2023-123206,Avery,Paper Item #41,-30.84,6,East,251.3,Home Office,Same Day,Massachusetts,Paper
+Technology,Seattle,Customer 792,0.1,CA-2023-991068,Brother,Phones Item #81,221.86,1,West,1628.72,Consumer,Standard Class,Washington,Phones
+Furniture,Seattle,Customer 242,0.45,CA-2023-121761,Avery,Tables Item #47,50.86,3,West,218.79,Home Office,Standard Class,Washington,Tables
+Office Supplies,Miami,Customer 213,0.1,CA-2023-553436,Brother,Paper Item #70,29.89,1,South,1522.09,Home Office,Same Day,Florida,Paper
+Furniture,Chicago,Customer 714,0.45,CA-2023-570896,Brother,Furnishings Item #48,-63.81,9,Central,2321.46,Home Office,Same Day,Illinois,Furnishings
+Technology,Houston,Customer 585,0.2,CA-2023-378543,Avery,Machines Item #24,-70.96,5,Central,955.65,Corporate,Standard Class,Texas,Machines
+Office Supplies,Seattle,Customer 638,0.1,CA-2023-215385,Wilson Jones,Labels Item #35,51.77,2,West,150.25,Consumer,Standard Class,Washington,Labels
+Office Supplies,New York City,Customer 506,0.7,CA-2023-487751,Apple,Labels Item #38,117.97,1,East,1000.87,Consumer,Same Day,New York,Labels
+Technology,Seattle,Customer 849,0,CA-2023-799202,Wilson Jones,Copiers Item #43,-101.07,10,West,671.37,Corporate,Second Class,Washington,Copiers
+Office Supplies,Seattle,Customer 226,0.7,CA-2023-993227,Brother,Labels Item #88,459.13,1,West,2588.61,Consumer,Second Class,Washington,Labels
+Technology,Los Angeles,Customer 324,0.1,CA-2023-522393,Logitech,Accessories Item #38,76,13,West,293.9,Home Office,Same Day,California,Accessories
+Furniture,Seattle,Customer 955,0.7,CA-2023-598243,Canon,Bookcases Item #12,703.32,2,West,2209.88,Corporate,First Class,Washington,Bookcases
+Technology,Phoenix,Customer 410,0.2,CA-2023-315515,HP,Phones Item #55,-171.17,6,West,942.89,Corporate,Second Class,Arizona,Phones
+Technology,Houston,Customer 528,0.1,CA-2023-678992,HP,Phones Item #61,51.77,3,Central,980.85,Home Office,First Class,Texas,Phones
+Technology,Houston,Customer 367,0.45,CA-2023-899366,Wilson Jones,Machines Item #71,135.5,6,Central,929.18,Corporate,Standard Class,Texas,Machines
+Office Supplies,Miami,Customer 754,0.45,CA-2023-695249,HP,Storage Item #46,-357.49,2,South,2083.98,Consumer,Second Class,Florida,Storage
+Office Supplies,Philadelphia,Customer 443,0.45,CA-2023-959555,Samsung,Appliances Item #46,57.82,10,East,1164.08,Consumer,Same Day,Pennsylvania,Appliances
+Office Supplies,Chicago,Customer 251,0.2,CA-2023-876547,Avery,Storage Item #43,609.72,14,Central,2988.5,Home Office,First Class,Illinois,Storage
+Technology,Los Angeles,Customer 856,0.2,CA-2023-389641,Canon,Copiers Item #39,-50.41,3,West,374.94,Consumer,Same Day,California,Copiers
+Office Supplies,New York City,Customer 451,0,CA-2023-300746,HP,Paper Item #71,321.36,14,East,2298.9,Consumer,Standard Class,New York,Paper
+Technology,Philadelphia,Customer 455,0,CA-2023-292255,Samsung,Phones Item #77,-5.27,1,East,208.9,Home Office,Second Class,Pennsylvania,Phones
+Office Supplies,Phoenix,Customer 481,0.2,CA-2023-779202,HP,Storage Item #97,-65.26,10,West,1778.63,Corporate,Second Class,Arizona,Storage
+Office Supplies,Philadelphia,Customer 962,0.7,CA-2023-476122,Canon,Art Item #19,740.15,12,East,2051.09,Consumer,First Class,Pennsylvania,Art
+Furniture,Miami,Customer 440,0.7,CA-2023-751497,Brother,Tables Item #19,11.36,11,South,1369.58,Home Office,Standard Class,Florida,Tables
+Office Supplies,Atlanta,Customer 114,0.1,CA-2023-502814,HP,Appliances Item #29,-337.52,2,South,2659.16,Corporate,Second Class,Georgia,Appliances
+Technology,Houston,Customer 536,0.45,CA-2023-360008,Samsung,Machines Item #24,461.39,13,Central,2257.3,Home Office,First Class,Texas,Machines
+Technology,Seattle,Customer 761,0.1,CA-2023-931392,Avery,Copiers Item #52,65.42,1,West,226.43,Home Office,Standard Class,Washington,Copiers
+Furniture,Los Angeles,Customer 495,0.7,CA-2023-714966,Avery,Tables Item #56,65.69,2,West,307.33,Home Office,Standard Class,California,Tables
+Furniture,Atlanta,Customer 766,0.45,CA-2023-670256,Brother,Bookcases Item #43,-96.88,10,South,1511.46,Home Office,Standard Class,Georgia,Bookcases
+Office Supplies,Philadelphia,Customer 190,0.7,CA-2023-343013,Apple,Binders Item #49,501.11,2,East,1492.37,Consumer,Same Day,Pennsylvania,Binders
+Technology,Houston,Customer 126,0.2,CA-2023-785501,Logitech,Copiers Item #16,237.07,14,Central,2077.04,Consumer,Second Class,Texas,Copiers
+Office Supplies,Phoenix,Customer 704,0.7,CA-2023-622945,Avery,Art Item #48,93.07,3,West,332.26,Corporate,First Class,Arizona,Art
+Furniture,Houston,Customer 599,0,CA-2023-391395,Samsung,Furnishings Item #22,8.51,7,Central,38.18,Corporate,Second Class,Texas,Furnishings
+Office Supplies,New York City,Customer 435,0.7,CA-2023-996348,Global,Labels Item #97,26.09,2,East,1546.03,Home Office,First Class,New York,Labels
+Technology,Seattle,Customer 243,0.7,CA-2023-762820,Logitech,Phones Item #15,-419.87,14,West,2324.33,Corporate,Same Day,Washington,Phones
+Furniture,Houston,Customer 235,0.2,CA-2023-799050,Global,Furnishings Item #56,97.12,1,Central,1281.34,Corporate,Same Day,Texas,Furnishings
+Office Supplies,Atlanta,Customer 104,0.45,CA-2023-819224,HP,Paper Item #31,-1.13,7,South,61.3,Corporate,First Class,Georgia,Paper
+Furniture,Houston,Customer 860,0.45,CA-2023-804971,Canon,Furnishings Item #82,8.27,10,Central,922.27,Consumer,Same Day,Texas,Furnishings
+Technology,Boston,Customer 309,0.2,CA-2023-473859,Logitech,Machines Item #27,363.8,9,East,2806.19,Corporate,Standard Class,Massachusetts,Machines
+Technology,Phoenix,Customer 417,0.45,CA-2023-556446,Wilson Jones,Phones Item #97,177.76,6,West,2694.49,Corporate,Second Class,Arizona,Phones
+Furniture,Chicago,Customer 249,0.2,CA-2023-655489,Canon,Tables Item #80,-174.76,3,Central,1485.69,Consumer,Standard Class,Illinois,Tables
+Technology,Atlanta,Customer 979,0.2,CA-2023-409041,Wilson Jones,Machines Item #84,685.93,4,South,2351.38,Home Office,First Class,Georgia,Machines
+Furniture,Philadelphia,Customer 732,0.1,CA-2023-923484,HP,Bookcases Item #92,41.79,7,East,262.65,Corporate,Second Class,Pennsylvania,Bookcases
+Office Supplies,Chicago,Customer 402,0.1,CA-2023-553889,Canon,Appliances Item #46,244.38,4,Central,694.6,Home Office,Same Day,Illinois,Appliances
+Office Supplies,Seattle,Customer 504,0.7,CA-2023-827566,Apple,Paper Item #82,-219.89,5,West,1633.44,Consumer,Same Day,Washington,Paper
+Office Supplies,Boston,Customer 246,0,CA-2023-906056,Avery,Storage Item #58,-245.52,1,East,2791.6,Home Office,Standard Class,Massachusetts,Storage
+Furniture,Houston,Customer 779,0.45,CA-2023-235440,Logitech,Chairs Item #84,275.73,8,Central,1697.47,Home Office,Second Class,Texas,Chairs
+Technology,Philadelphia,Customer 303,0.45,CA-2023-875872,Brother,Copiers Item #32,-117.31,9,East,1666.61,Corporate,Same Day,Pennsylvania,Copiers
+Office Supplies,Houston,Customer 446,0.1,CA-2023-980572,Apple,Appliances Item #40,-27.97,4,Central,1925.32,Corporate,Standard Class,Texas,Appliances
+Furniture,Houston,Customer 313,0.1,CA-2023-342004,Logitech,Chairs Item #32,-37.52,6,Central,957.14,Consumer,Same Day,Texas,Chairs
+Office Supplies,Boston,Customer 191,0.45,CA-2023-270911,Wilson Jones,Binders Item #63,-259.14,12,East,2750.93,Home Office,Same Day,Massachusetts,Binders
+Office Supplies,New York City,Customer 523,0.2,CA-2023-355510,Wilson Jones,Paper Item #97,220.83,14,East,784.51,Consumer,Standard Class,New York,Paper
+Technology,Seattle,Customer 287,0.1,CA-2023-734181,Canon,Phones Item #82,-5.09,4,West,452.73,Home Office,Standard Class,Washington,Phones
+Furniture,Chicago,Customer 329,0.1,CA-2023-175850,Apple,Furnishings Item #25,-100.64,11,Central,1056.47,Consumer,Second Class,Illinois,Furnishings
+Furniture,Los Angeles,Customer 996,0.45,CA-2023-148042,HP,Furnishings Item #53,-439.7,6,West,2468.14,Corporate,Second Class,California,Furnishings
+Furniture,New York City,Customer 938,0.1,CA-2023-985390,HP,Tables Item #79,-398.24,14,East,2712.43,Consumer,Second Class,New York,Tables
+Office Supplies,Miami,Customer 766,0.45,CA-2023-442950,HP,Storage Item #24,-324.41,5,South,2535.58,Consumer,Same Day,Florida,Storage
+Office Supplies,Boston,Customer 490,0.7,CA-2023-706259,Samsung,Labels Item #70,-332.8,12,East,2768.2,Home Office,Same Day,Massachusetts,Labels
+Technology,Chicago,Customer 311,0.1,CA-2023-744647,Samsung,Accessories Item #55,-20.85,8,Central,618.96,Consumer,Same Day,Illinois,Accessories
+Technology,Boston,Customer 148,0.45,CA-2023-468264,Avery,Machines Item #41,207.89,1,East,1547.76,Home Office,Standard Class,Massachusetts,Machines
+Furniture,Chicago,Customer 544,0.7,CA-2023-983443,Wilson Jones,Tables Item #12,-336.04,7,Central,2202.81,Consumer,Standard Class,Illinois,Tables
+Furniture,Houston,Customer 725,0.45,CA-2023-389387,Wilson Jones,Bookcases Item #37,200.65,6,Central,1948.32,Corporate,Same Day,Texas,Bookcases
+Furniture,Boston,Customer 978,0.7,CA-2023-435834,Logitech,Tables Item #90,18.41,12,East,998.08,Consumer,Standard Class,Massachusetts,Tables
+Technology,Seattle,Customer 324,0.2,CA-2023-634201,Logitech,Copiers Item #92,183.57,9,West,688.66,Consumer,Second Class,Washington,Copiers
+Technology,Philadelphia,Customer 605,0,CA-2023-540737,Canon,Machines Item #63,299.89,6,East,2338.07,Home Office,First Class,Pennsylvania,Machines
+Furniture,Houston,Customer 593,0,CA-2023-451417,Avery,Chairs Item #97,223.19,12,Central,769.29,Corporate,Second Class,Texas,Chairs
+Office Supplies,Houston,Customer 314,0.1,CA-2023-660356,HP,Art Item #32,52.85,12,Central,149.93,Corporate,First Class,Texas,Art
+Office Supplies,Miami,Customer 403,0.45,CA-2023-227210,Canon,Binders Item #31,-119.48,5,South,873.36,Corporate,Standard Class,Florida,Binders
+Office Supplies,Los Angeles,Customer 950,0.7,CA-2023-732217,Canon,Labels Item #99,309.82,10,West,1659.54,Consumer,Same Day,California,Labels
+Technology,Boston,Customer 535,0.7,CA-2023-711701,Samsung,Machines Item #83,581.14,10,East,2939.75,Home Office,Second Class,Massachusetts,Machines
+Technology,Miami,Customer 722,0.45,CA-2023-219665,Brother,Copiers Item #33,450.5,3,South,2261.64,Corporate,Second Class,Florida,Copiers
+Furniture,Houston,Customer 522,0,CA-2023-197025,Wilson Jones,Bookcases Item #25,127.44,8,Central,2513.26,Consumer,Same Day,Texas,Bookcases
+Office Supplies,Los Angeles,Customer 463,0.45,CA-2023-975908,Brother,Paper Item #22,86.13,9,West,2110.26,Home Office,Second Class,California,Paper
+Furniture,Chicago,Customer 599,0.7,CA-2023-502234,Global,Tables Item #97,321.93,9,Central,898.17,Home Office,First Class,Illinois,Tables
+Furniture,Houston,Customer 843,0.1,CA-2023-844983,Brother,Furnishings Item #95,46.9,13,Central,121.2,Corporate,Standard Class,Texas,Furnishings
+Office Supplies,Phoenix,Customer 241,0.7,CA-2023-999042,Samsung,Binders Item #62,-272.8,9,West,1379.71,Consumer,Same Day,Arizona,Binders
+Technology,Boston,Customer 274,0.2,CA-2023-160234,Canon,Accessories Item #92,602.5,5,East,2461.48,Home Office,Standard Class,Massachusetts,Accessories
+Office Supplies,Miami,Customer 254,0,CA-2023-256357,Canon,Binders Item #28,578.39,5,South,1786.98,Home Office,Standard Class,Florida,Binders
+Technology,Phoenix,Customer 183,0.7,CA-2023-910570,HP,Phones Item #68,-38.53,11,West,692.83,Corporate,Same Day,Arizona,Phones
+Furniture,Philadelphia,Customer 114,0.2,CA-2023-623621,Canon,Furnishings Item #94,25.76,7,East,68.86,Corporate,Standard Class,Pennsylvania,Furnishings
+Technology,Philadelphia,Customer 255,0.2,CA-2023-657862,Brother,Machines Item #75,670.15,11,East,2850.16,Home Office,Same Day,Pennsylvania,Machines
+Technology,Houston,Customer 684,0,CA-2023-799570,Canon,Accessories Item #82,-90.3,11,Central,1320.67,Home Office,Standard Class,Texas,Accessories
+Office Supplies,Phoenix,Customer 540,0.45,CA-2023-292195,Wilson Jones,Appliances Item #92,-154.07,2,West,1719.94,Consumer,First Class,Arizona,Appliances
+Office Supplies,Houston,Customer 554,0.1,CA-2023-808897,Logitech,Paper Item #95,457.8,4,Central,2376.07,Consumer,Second Class,Texas,Paper
+Office Supplies,Chicago,Customer 860,0.7,CA-2023-918445,Apple,Labels Item #97,559.67,5,Central,1433.27,Consumer,Same Day,Illinois,Labels
+Technology,Phoenix,Customer 128,0.45,CA-2023-823011,Samsung,Machines Item #87,79.6,9,West,1032.87,Home Office,Standard Class,Arizona,Machines
+Technology,Boston,Customer 710,0.2,CA-2023-360720,Brother,Phones Item #53,19.02,10,East,2233.93,Corporate,Standard Class,Massachusetts,Phones
+Furniture,Phoenix,Customer 309,0,CA-2023-532576,Wilson Jones,Furnishings Item #90,915.91,3,West,2809.25,Corporate,Standard Class,Arizona,Furnishings
+Furniture,Chicago,Customer 225,0.7,CA-2023-828221,Apple,Tables Item #65,227.7,6,Central,2348.07,Corporate,Standard Class,Illinois,Tables
+Furniture,Seattle,Customer 801,0.1,CA-2023-427216,Logitech,Chairs Item #80,706.74,2,West,2781.54,Consumer,Standard Class,Washington,Chairs
+Furniture,Los Angeles,Customer 519,0.7,CA-2023-229766,Global,Bookcases Item #40,342.41,14,West,1317.58,Consumer,First Class,California,Bookcases
+Furniture,Atlanta,Customer 801,0.45,CA-2023-146029,Global,Bookcases Item #95,13.63,8,South,2744.63,Consumer,Same Day,Georgia,Bookcases
+Furniture,Phoenix,Customer 692,0.2,CA-2023-577366,Brother,Chairs Item #45,325.79,7,West,1547.64,Consumer,Same Day,Arizona,Chairs
+Technology,Seattle,Customer 899,0.7,CA-2023-109517,Brother,Phones Item #96,72.61,1,West,1080.93,Corporate,Second Class,Washington,Phones
+Office Supplies,Los Angeles,Customer 550,0.1,CA-2023-855680,Apple,Labels Item #93,451.16,2,West,1712.08,Corporate,Same Day,California,Labels
+Office Supplies,Atlanta,Customer 401,0.45,CA-2023-580686,Logitech,Art Item #94,97.31,8,South,1161,Consumer,First Class,Georgia,Art
+Technology,Seattle,Customer 309,0.45,CA-2023-295651,Avery,Accessories Item #19,238.89,12,West,2832.35,Consumer,Standard Class,Washington,Accessories
+Technology,Philadelphia,Customer 515,0.45,CA-2023-870456,Samsung,Machines Item #45,888.85,11,East,2790.25,Corporate,First Class,Pennsylvania,Machines
+Technology,Miami,Customer 196,0.1,CA-2023-542796,Canon,Machines Item #51,-81.82,14,South,1326.23,Consumer,First Class,Florida,Machines
+Office Supplies,Philadelphia,Customer 909,0,CA-2023-792606,Global,Storage Item #96,-46.96,11,East,330.35,Consumer,First Class,Pennsylvania,Storage
+Office Supplies,New York City,Customer 414,0.1,CA-2023-188666,Avery,Appliances Item #32,490.93,6,East,2280.52,Home Office,Second Class,New York,Appliances
+Technology,Phoenix,Customer 894,0.45,CA-2023-148135,Wilson Jones,Machines Item #80,269.97,14,West,2710.95,Corporate,Second Class,Arizona,Machines
+Furniture,Miami,Customer 375,0.7,CA-2023-705988,Brother,Chairs Item #58,28.43,11,South,138.14,Corporate,Standard Class,Florida,Chairs
+Furniture,Boston,Customer 154,0.1,CA-2023-464726,Logitech,Tables Item #87,616.12,9,East,2301.76,Corporate,First Class,Massachusetts,Tables
+Furniture,Miami,Customer 285,0.7,CA-2023-210878,Canon,Furnishings Item #72,157.46,1,South,621.87,Corporate,Same Day,Florida,Furnishings
+Technology,Boston,Customer 579,0.45,CA-2023-697339,Logitech,Accessories Item #84,-10.06,11,East,1580.57,Corporate,Standard Class,Massachusetts,Accessories
+Technology,Atlanta,Customer 636,0,CA-2023-349806,HP,Machines Item #78,-124.02,4,South,762.18,Home Office,First Class,Georgia,Machines
+Office Supplies,Miami,Customer 135,0.2,CA-2023-619402,Samsung,Binders Item #96,93.61,6,South,382.07,Home Office,Same Day,Florida,Binders
+Furniture,Seattle,Customer 321,0.45,CA-2023-214416,Canon,Chairs Item #22,135.36,10,West,1721.6,Corporate,Second Class,Washington,Chairs
+Office Supplies,Houston,Customer 610,0.1,CA-2023-126048,Logitech,Labels Item #47,-21.83,13,Central,262.47,Home Office,Standard Class,Texas,Labels
+Office Supplies,Seattle,Customer 160,0.1,CA-2023-782988,Brother,Storage Item #89,348.14,4,West,1239.94,Consumer,First Class,Washington,Storage
+Office Supplies,Seattle,Customer 547,0.45,CA-2023-512194,Global,Storage Item #24,705.94,11,West,1818.87,Home Office,Same Day,Washington,Storage
+Technology,Phoenix,Customer 556,0.1,CA-2023-713942,Logitech,Accessories Item #27,590.67,6,West,2878.82,Corporate,Second Class,Arizona,Accessories
+Technology,Miami,Customer 858,0.7,CA-2023-989511,Brother,Copiers Item #74,203.8,11,South,602.18,Corporate,Same Day,Florida,Copiers
+Furniture,Los Angeles,Customer 195,0.7,CA-2023-770722,Brother,Furnishings Item #96,206.24,3,West,1650.11,Consumer,Standard Class,California,Furnishings
+Office Supplies,Los Angeles,Customer 900,0.2,CA-2023-651129,Avery,Appliances Item #18,296.86,8,West,1945.78,Home Office,Standard Class,California,Appliances
+Furniture,Phoenix,Customer 262,0.2,CA-2023-571158,HP,Chairs Item #46,-175.54,3,West,1625.27,Home Office,Standard Class,Arizona,Chairs
+Furniture,Boston,Customer 650,0.7,CA-2023-452159,Apple,Chairs Item #78,-33.7,14,East,630.11,Home Office,Same Day,Massachusetts,Chairs
+Technology,Atlanta,Customer 678,0,CA-2023-105063,Brother,Machines Item #49,138.18,4,South,1421.1,Home Office,Same Day,Georgia,Machines
+Office Supplies,Chicago,Customer 672,0.7,CA-2023-645761,Global,Paper Item #23,-39.88,8,Central,1109.41,Corporate,Standard Class,Illinois,Paper
+Office Supplies,Houston,Customer 486,0.1,CA-2023-608987,Brother,Storage Item #12,108.15,6,Central,618.18,Consumer,Standard Class,Texas,Storage
+Technology,Phoenix,Customer 800,0.45,CA-2023-403092,Wilson Jones,Phones Item #76,-98.73,4,West,573.56,Consumer,First Class,Arizona,Phones
+Furniture,Phoenix,Customer 536,0.7,CA-2023-717654,Samsung,Tables Item #93,444.19,14,West,1282.45,Home Office,Second Class,Arizona,Tables
+Office Supplies,Seattle,Customer 324,0.45,CA-2023-623202,Wilson Jones,Paper Item #57,60.76,7,West,289.73,Home Office,First Class,Washington,Paper
+Technology,Philadelphia,Customer 420,0.45,CA-2023-206257,Apple,Phones Item #31,-201.29,8,East,1682.69,Corporate,Standard Class,Pennsylvania,Phones
+Office Supplies,Phoenix,Customer 499,0,CA-2023-628327,Apple,Labels Item #71,125.35,4,West,465.42,Home Office,First Class,Arizona,Labels
+Technology,Seattle,Customer 308,0.2,CA-2023-945037,Apple,Phones Item #25,184.4,4,West,2933.27,Consumer,Standard Class,Washington,Phones
+Office Supplies,Atlanta,Customer 971,0.2,CA-2023-355400,HP,Binders Item #86,-41.79,3,South,1241,Consumer,Second Class,Georgia,Binders
+Office Supplies,Miami,Customer 240,0.7,CA-2023-221499,Apple,Labels Item #90,83.55,10,South,337.75,Consumer,Same Day,Florida,Labels
+Furniture,Seattle,Customer 375,0,CA-2023-232426,HP,Bookcases Item #28,-91.12,13,West,1005.85,Home Office,Same Day,Washington,Bookcases
+Furniture,Chicago,Customer 447,0.7,CA-2023-285371,Samsung,Bookcases Item #64,256.92,2,Central,1008.28,Consumer,Same Day,Illinois,Bookcases
+Furniture,Los Angeles,Customer 633,0.7,CA-2023-978959,Brother,Bookcases Item #13,169.04,10,West,1280.75,Home Office,Same Day,California,Bookcases
+Furniture,New York City,Customer 223,0.1,CA-2023-485578,Avery,Furnishings Item #25,324.56,8,East,1822.14,Home Office,Second Class,New York,Furnishings
+Office Supplies,Philadelphia,Customer 627,0.1,CA-2023-703094,Wilson Jones,Art Item #55,-81.14,7,East,721.81,Home Office,Second Class,Pennsylvania,Art
+Office Supplies,Chicago,Customer 611,0.45,CA-2023-467042,Wilson Jones,Appliances Item #84,-320.48,14,Central,2398.22,Home Office,Second Class,Illinois,Appliances
+Furniture,New York City,Customer 912,0.45,CA-2023-301568,Global,Furnishings Item #85,-139.09,13,East,2458.9,Consumer,Standard Class,New York,Furnishings
+Technology,Atlanta,Customer 807,0,CA-2023-604571,HP,Machines Item #73,-127.96,3,South,2184.84,Home Office,Second Class,Georgia,Machines
+Technology,Atlanta,Customer 705,0.7,CA-2023-481690,Wilson Jones,Phones Item #71,172.3,14,South,1613.27,Consumer,Second Class,Georgia,Phones
+Technology,Seattle,Customer 129,0.1,CA-2023-193592,Logitech,Phones Item #99,-485.39,8,West,2450.58,Consumer,Standard Class,Washington,Phones
+Furniture,Atlanta,Customer 351,0.45,CA-2023-848053,Global,Tables Item #78,218.06,14,South,2317.62,Home Office,Second Class,Georgia,Tables
+Office Supplies,New York City,Customer 517,0,CA-2023-575317,Apple,Labels Item #61,-494.87,9,East,2756.15,Consumer,First Class,New York,Labels
+Technology,Houston,Customer 803,0.1,CA-2023-734589,Canon,Accessories Item #32,461.72,13,Central,1331.72,Consumer,Second Class,Texas,Accessories
+Office Supplies,Miami,Customer 647,0,CA-2023-611135,Avery,Appliances Item #33,570.91,4,South,2360.45,Corporate,First Class,Florida,Appliances
+Technology,Boston,Customer 521,0.45,CA-2023-604566,Canon,Accessories Item #48,260.82,13,East,869.53,Corporate,Same Day,Massachusetts,Accessories
+Office Supplies,Chicago,Customer 211,0.1,CA-2023-194236,Avery,Paper Item #93,265.22,6,Central,2174.28,Consumer,Second Class,Illinois,Paper
+Technology,Atlanta,Customer 249,0.7,CA-2023-483184,Canon,Phones Item #90,-215.07,7,South,2576.12,Home Office,Same Day,Georgia,Phones
+Office Supplies,Atlanta,Customer 152,0,CA-2023-435902,HP,Storage Item #84,478.59,8,South,1275.64,Consumer,Standard Class,Georgia,Storage
+Office Supplies,Los Angeles,Customer 540,0.1,CA-2023-619067,Avery,Appliances Item #17,274.64,3,West,836.55,Corporate,Same Day,California,Appliances
+Technology,Los Angeles,Customer 668,0.7,CA-2023-872461,Global,Copiers Item #38,288.3,3,West,1899.82,Home Office,First Class,California,Copiers
+Office Supplies,New York City,Customer 653,0.45,CA-2023-562192,Avery,Storage Item #37,537.07,11,East,1669,Corporate,Second Class,New York,Storage
+Office Supplies,Philadelphia,Customer 873,0.1,CA-2023-112576,Canon,Art Item #47,-102.1,4,East,546.78,Consumer,Second Class,Pennsylvania,Art
+Office Supplies,Miami,Customer 497,0.45,CA-2023-774557,Samsung,Paper Item #83,88.68,14,South,2341.38,Consumer,Same Day,Florida,Paper
+Office Supplies,Boston,Customer 611,0.7,CA-2023-609788,HP,Labels Item #78,-42.69,2,East,1961.42,Home Office,Standard Class,Massachusetts,Labels
+Office Supplies,New York City,Customer 982,0.1,CA-2023-331398,Canon,Appliances Item #98,-71.86,1,East,1377.41,Consumer,Same Day,New York,Appliances
+Office Supplies,Miami,Customer 176,0.45,CA-2023-773878,Brother,Binders Item #58,173.02,12,South,926.76,Home Office,Standard Class,Florida,Binders
+Technology,Miami,Customer 261,0,CA-2023-399976,Wilson Jones,Machines Item #93,42.64,11,South,2034.19,Consumer,Standard Class,Florida,Machines
+Furniture,Seattle,Customer 364,0.45,CA-2023-580944,Avery,Bookcases Item #10,141.39,10,West,470.31,Consumer,First Class,Washington,Bookcases
+Technology,Atlanta,Customer 154,0.2,CA-2023-743540,HP,Accessories Item #24,114.83,8,South,2549.59,Consumer,Standard Class,Georgia,Accessories
+Furniture,Boston,Customer 281,0.1,CA-2023-289417,Samsung,Bookcases Item #54,936.12,11,East,2493.53,Corporate,Standard Class,Massachusetts,Bookcases
+Technology,Miami,Customer 559,0,CA-2023-411557,Brother,Copiers Item #47,65.65,7,South,1896.11,Consumer,Second Class,Florida,Copiers
+Office Supplies,Phoenix,Customer 808,0.7,CA-2023-525127,Wilson Jones,Appliances Item #22,878.41,14,West,2453.71,Consumer,Same Day,Arizona,Appliances
+Furniture,Atlanta,Customer 527,0.7,CA-2023-980690,Global,Furnishings Item #44,-36.49,12,South,1114.81,Consumer,First Class,Georgia,Furnishings
+Furniture,Phoenix,Customer 541,0.2,CA-2023-337886,Logitech,Furnishings Item #26,-122.15,7,West,1811.98,Corporate,Second Class,Arizona,Furnishings
+Office Supplies,Miami,Customer 408,0.7,CA-2023-800791,Global,Storage Item #95,800.12,9,South,2514.51,Consumer,First Class,Florida,Storage
+Office Supplies,Chicago,Customer 363,0.1,CA-2023-779216,Brother,Art Item #85,199.59,11,Central,1079.36,Consumer,Second Class,Illinois,Art
+Technology,Phoenix,Customer 309,0,CA-2023-379163,Wilson Jones,Machines Item #95,-103.35,2,West,912.72,Corporate,Standard Class,Arizona,Machines
+Office Supplies,Atlanta,Customer 329,0.2,CA-2023-349167,Samsung,Art Item #48,-259.47,10,South,1790.67,Consumer,Standard Class,Georgia,Art
+Technology,Los Angeles,Customer 506,0.7,CA-2023-604581,Brother,Machines Item #25,199.02,5,West,605.29,Consumer,Standard Class,California,Machines
+Office Supplies,Los Angeles,Customer 701,0,CA-2023-553519,Samsung,Binders Item #26,441.94,1,West,1256.5,Home Office,Standard Class,California,Binders
+Furniture,Houston,Customer 888,0,CA-2023-326767,Brother,Bookcases Item #89,216.72,2,Central,2055.35,Consumer,Second Class,Texas,Bookcases
+Furniture,Miami,Customer 702,0.45,CA-2023-668752,Canon,Tables Item #86,103.49,14,South,506.77,Consumer,Same Day,Florida,Tables
+Technology,New York City,Customer 196,0.7,CA-2023-623092,Brother,Machines Item #16,641.84,6,East,2979.91,Home Office,Same Day,New York,Machines
+Office Supplies,Miami,Customer 607,0.1,CA-2023-766917,Avery,Paper Item #97,630.41,14,South,1682.48,Home Office,First Class,Florida,Paper
+Office Supplies,Atlanta,Customer 621,0,CA-2023-781770,Samsung,Paper Item #94,-29.45,6,South,591.26,Consumer,Same Day,Georgia,Paper
+Technology,Philadelphia,Customer 744,0.45,CA-2023-210891,Avery,Phones Item #17,1025.96,4,East,2805.83,Home Office,Same Day,Pennsylvania,Phones
+Furniture,Los Angeles,Customer 993,0.45,CA-2023-452081,Samsung,Chairs Item #31,-106.51,2,West,619.47,Corporate,Standard Class,California,Chairs
+Office Supplies,Chicago,Customer 181,0.7,CA-2023-139362,Avery,Art Item #26,530.99,7,Central,1836.42,Corporate,First Class,Illinois,Art
+Technology,New York City,Customer 905,0.2,CA-2023-666948,Global,Phones Item #73,779.79,3,East,2916.18,Corporate,Same Day,New York,Phones
+Technology,Phoenix,Customer 537,0.2,CA-2023-427896,Wilson Jones,Phones Item #38,154.41,10,West,419.45,Corporate,First Class,Arizona,Phones
+Technology,Houston,Customer 437,0,CA-2023-196805,HP,Machines Item #47,138.04,9,Central,619.32,Consumer,Second Class,Texas,Machines
+Furniture,Boston,Customer 356,0.1,CA-2023-430288,Global,Chairs Item #75,-20.88,6,East,2912.83,Consumer,Standard Class,Massachusetts,Chairs
+Technology,Boston,Customer 262,0.2,CA-2023-437429,Canon,Phones Item #96,49.58,3,East,1747.42,Home Office,Same Day,Massachusetts,Phones
+Technology,Houston,Customer 603,0.2,CA-2023-954090,Avery,Machines Item #12,-26.47,9,Central,835.66,Corporate,Standard Class,Texas,Machines
+Technology,Houston,Customer 566,0,CA-2023-103335,Canon,Phones Item #82,735.9,8,Central,1999.79,Consumer,First Class,Texas,Phones
+Furniture,New York City,Customer 844,0.1,CA-2023-588083,Brother,Furnishings Item #92,-44.89,13,East,1705.14,Consumer,Second Class,New York,Furnishings
+Office Supplies,Philadelphia,Customer 106,0.2,CA-2023-237886,Logitech,Storage Item #85,-20.05,9,East,1019.25,Home Office,First Class,Pennsylvania,Storage
+Furniture,New York City,Customer 890,0.1,CA-2023-676039,Samsung,Furnishings Item #44,108.96,3,East,313.22,Home Office,Same Day,New York,Furnishings
+Technology,Atlanta,Customer 799,0.1,CA-2023-994649,Canon,Accessories Item #16,-5.75,13,South,1811.01,Consumer,First Class,Georgia,Accessories
+Furniture,Phoenix,Customer 275,0.7,CA-2023-650697,Canon,Bookcases Item #13,177.83,11,West,2088.41,Consumer,First Class,Arizona,Bookcases
+Technology,Los Angeles,Customer 546,0.45,CA-2023-785415,Avery,Machines Item #15,423.47,8,West,1800.37,Home Office,First Class,California,Machines
+Technology,Chicago,Customer 324,0.45,CA-2023-712651,Apple,Machines Item #93,1.7,1,Central,669.95,Corporate,Same Day,Illinois,Machines
+Furniture,Atlanta,Customer 157,0.2,CA-2023-175768,Avery,Bookcases Item #34,991.77,14,South,2821.65,Consumer,First Class,Georgia,Bookcases
+Office Supplies,Seattle,Customer 738,0.45,CA-2023-817561,HP,Appliances Item #13,-114.5,12,West,1761.29,Home Office,Standard Class,Washington,Appliances
+Furniture,Houston,Customer 754,0,CA-2023-283960,Avery,Chairs Item #43,49.47,12,Central,1047.21,Home Office,First Class,Texas,Chairs
+Technology,Chicago,Customer 750,0.1,CA-2023-841785,Brother,Phones Item #53,116.38,1,Central,461.76,Home Office,Same Day,Illinois,Phones
+Office Supplies,Philadelphia,Customer 868,0.2,CA-2023-349948,HP,Appliances Item #80,693.72,11,East,2494.44,Home Office,First Class,Pennsylvania,Appliances
+Furniture,Houston,Customer 183,0.1,CA-2023-804433,Samsung,Tables Item #85,462.02,4,Central,1778.81,Consumer,First Class,Texas,Tables
+Technology,New York City,Customer 114,0,CA-2023-369191,Apple,Phones Item #36,284.07,13,East,1019.64,Consumer,Standard Class,New York,Phones
+Office Supplies,Chicago,Customer 142,0.2,CA-2023-607737,HP,Appliances Item #42,-472.53,5,Central,2550.32,Corporate,Second Class,Illinois,Appliances
+Technology,Atlanta,Customer 183,0,CA-2023-620217,Global,Accessories Item #61,160.06,3,South,1443.48,Home Office,Second Class,Georgia,Accessories
+Furniture,Atlanta,Customer 650,0.7,CA-2023-499466,HP,Chairs Item #60,388.44,14,South,1755.58,Home Office,Second Class,Georgia,Chairs
+Furniture,Phoenix,Customer 584,0.7,CA-2023-425443,Samsung,Tables Item #72,457.87,14,West,1323.61,Home Office,Standard Class,Arizona,Tables
+Furniture,Los Angeles,Customer 983,0.45,CA-2023-880742,Brother,Furnishings Item #97,-117.55,10,West,2624.2,Corporate,Same Day,California,Furnishings
+Office Supplies,Chicago,Customer 843,0.1,CA-2023-829072,Apple,Art Item #33,472.23,4,Central,1604.03,Consumer,First Class,Illinois,Art
+Furniture,Houston,Customer 132,0.2,CA-2023-809483,Logitech,Furnishings Item #62,176.05,1,Central,813.03,Home Office,Same Day,Texas,Furnishings
+Technology,Houston,Customer 954,0.2,CA-2023-222597,Brother,Machines Item #54,-55.08,5,Central,2890.73,Corporate,Second Class,Texas,Machines
+Technology,Houston,Customer 291,0.45,CA-2023-726490,Global,Phones Item #37,320.16,4,Central,1558.26,Corporate,First Class,Texas,Phones
+Office Supplies,New York City,Customer 233,0.1,CA-2023-170528,Global,Appliances Item #46,1133.44,5,East,2876.93,Corporate,Standard Class,New York,Appliances
+Technology,Atlanta,Customer 281,0,CA-2023-997334,Avery,Machines Item #39,220.12,6,South,1083.08,Corporate,First Class,Georgia,Machines
+Office Supplies,Atlanta,Customer 557,0.1,CA-2023-938980,Avery,Binders Item #95,-344.81,11,South,2194.58,Consumer,Standard Class,Georgia,Binders
+Office Supplies,Seattle,Customer 146,0.45,CA-2023-280578,Brother,Appliances Item #16,-115.52,13,West,2533.1,Corporate,First Class,Washington,Appliances
+Office Supplies,Miami,Customer 514,0.1,CA-2023-716759,Avery,Labels Item #52,1040.36,13,South,2941.95,Home Office,Standard Class,Florida,Labels
+Office Supplies,Boston,Customer 766,0.2,CA-2023-921749,Wilson Jones,Labels Item #84,10.4,8,East,58.66,Home Office,Same Day,Massachusetts,Labels
+Furniture,Boston,Customer 262,0.2,CA-2023-774236,HP,Bookcases Item #50,664.65,9,East,2032.55,Consumer,First Class,Massachusetts,Bookcases
+Office Supplies,New York City,Customer 753,0,CA-2023-797196,Samsung,Art Item #65,623.17,6,East,2981.26,Home Office,Second Class,New York,Art
+Technology,Atlanta,Customer 621,0.45,CA-2023-952160,Logitech,Copiers Item #72,-56.17,5,South,380.31,Consumer,Second Class,Georgia,Copiers
+Technology,Boston,Customer 444,0.45,CA-2023-102169,HP,Accessories Item #90,386.48,3,East,1716.09,Consumer,Second Class,Massachusetts,Accessories
+Furniture,Boston,Customer 877,0.1,CA-2023-944213,Logitech,Tables Item #29,-6.77,6,East,757.53,Home Office,Second Class,Massachusetts,Tables
+Office Supplies,Seattle,Customer 290,0.7,CA-2023-281230,Avery,Storage Item #49,694.42,9,West,2606.62,Consumer,Standard Class,Washington,Storage
+Technology,Los Angeles,Customer 301,0.2,CA-2023-662490,Samsung,Accessories Item #82,328.35,8,West,1945.96,Home Office,Standard Class,California,Accessories
+Office Supplies,Boston,Customer 435,0.2,CA-2023-219106,Brother,Appliances Item #71,422.73,10,East,1931.17,Home Office,Standard Class,Massachusetts,Appliances
+Office Supplies,Chicago,Customer 243,0,CA-2023-915622,Samsung,Binders Item #68,85.11,11,Central,219.39,Home Office,Second Class,Illinois,Binders
+Technology,Philadelphia,Customer 544,0.2,CA-2023-379465,Avery,Phones Item #78,-314.51,8,East,2020.78,Corporate,Second Class,Pennsylvania,Phones
